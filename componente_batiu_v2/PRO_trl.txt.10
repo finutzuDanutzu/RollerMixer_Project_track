@@ -1,0 +1,968 @@
+﻿!UI trail file version 1
+!Application name  `PRO`
+! Message Dialog: Warning
+!               : Are you sure you want to delete the selected item?
+!               : Deletion of the item may lead to situations where
+!               : another item cannot be regenerated.
+~ Activate `UI Message Dialog` `ok`
+!%CI"F:\UPT\Mecanica\Robotica-dual\Anul_II_mec\Sem_2\Hamilton_CE\SA_II\rollerMixer\Proiect Dragos\cap_rola.prt.2" has been deleted successfully.
+~ Select `file_open` `Ph_list.Filelist` 1 `cap_role.prt`
+~ RButtonArm `file_open` `Ph_list.Filelist` `cap_role.prt`
+~ PopupOver `file_open` `listPopup` 1 `Ph_list.Filelist`
+~ Open `file_open` `listPopup`
+~ Close `file_open` `listPopup`
+~ Activate `file_open` `psh_delete1`
+! Message Dialog: Warning
+!               : Are you sure you want to delete the selected item?
+!               : Deletion of the item may lead to situations where
+!               : another item cannot be regenerated.
+~ Activate `UI Message Dialog` `ok`
+!%CI"F:\UPT\Mecanica\Robotica-dual\Anul_II_mec\Sem_2\Hamilton_CE\SA_II\rollerMixer\Proiect Dragos\cap_role.prt.6" has been deleted successfully.
+~ Select `file_open` `Ph_list.Filelist` 1 `carcasa_electronica.prt`
+~ Select `file_open` `Ph_list.Filelist` 1 `carcasa_electronica.prt`
+~ Activate `file_open` `Ph_list.Filelist` 1 `carcasa_electronica.prt`
+!Command ProCmdModelOpenExe was pushed from the software.
+< 2 1.079000 1079 0 0 1079 2240 0 0 1400 13
+< 2 1.033000 1033 0 0 998 2240 0 0 1400 13
+< 2 1.211259 1807 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1737 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1761 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1785 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1809 0 0 1022 2240 0 0 1400 13
+!28-May-26 18:08:11  Start F:\UPT\Mecanica\Robotica-dual\Anul_II_mec\Sem_2\Hamilton_CE\SA_II\rollerMixer\Proiect Dragos\carcasa_electronica.prt.2
+!28-May-26 18:08:11  End   F:\UPT\Mecanica\Robotica-dual\Anul_II_mec\Sem_2\Hamilton_CE\SA_II\rollerMixer\Proiect Dragos\carcasa_electronica.prt.2
+< 2 1.211259 1691 0 0 1022 2240 0 0 1400 13
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+< 2 1.204148 1691 0 0 1016 2240 0 0 1400 13
+~ Wheel `main_dlg_cur` `proe_win` 9 750 471 393216 0 1691 1016 2240 1400 218278
+~ Wheel `main_dlg_cur` `proe_win` 9 751 476 393216 0 1691 1016 2240 1400 218362
+~ MButtonArm `main_dlg_cur` `proe_win` 9 779 565 0 2 1691 1016 2240 1400 218770
+~ Move `main_dlg_cur` `proe_win` 9 779 564 0 1026 1691 1016 2240 1400 218881
+~ Move `main_dlg_cur` `proe_win` 9 779 561 0 1026 1691 1016 2240 1400 218889
+~ Move `main_dlg_cur` `proe_win` 9 778 559 0 1538 1691 1016 2240 1400 218898
+~ Move `main_dlg_cur` `proe_win` 9 777 557 0 1538 1691 1016 2240 1400 218905
+~ Move `main_dlg_cur` `proe_win` 9 776 554 0 1538 1691 1016 2240 1400 218913
+~ Move `main_dlg_cur` `proe_win` 9 775 552 0 1538 1691 1016 2240 1400 218920
+~ Move `main_dlg_cur` `proe_win` 9 775 549 0 1026 1691 1016 2240 1400 218929
+~ Move `main_dlg_cur` `proe_win` 9 774 546 0 1538 1691 1016 2240 1400 218938
+~ Move `main_dlg_cur` `proe_win` 9 773 543 0 1538 1691 1016 2240 1400 218946
+~ Move `main_dlg_cur` `proe_win` 9 772 538 0 1538 1691 1016 2240 1400 218953
+~ Move `main_dlg_cur` `proe_win` 9 772 534 0 1026 1691 1016 2240 1400 218961
+~ Move `main_dlg_cur` `proe_win` 9 771 532 0 1538 1691 1016 2240 1400 218968
+~ Move `main_dlg_cur` `proe_win` 9 770 529 0 1538 1691 1016 2240 1400 218976
+~ Move `main_dlg_cur` `proe_win` 9 769 526 0 1538 1691 1016 2240 1400 218985
+~ Move `main_dlg_cur` `proe_win` 9 768 524 0 1538 1691 1016 2240 1400 218993
+~ Move `main_dlg_cur` `proe_win` 9 767 521 0 1538 1691 1016 2240 1400 219001
+~ Move `main_dlg_cur` `proe_win` 9 766 517 0 1538 1691 1016 2240 1400 219009
+~ Move `main_dlg_cur` `proe_win` 9 765 515 0 1538 1691 1016 2240 1400 219017
+~ Move `main_dlg_cur` `proe_win` 9 764 510 0 1538 1691 1016 2240 1400 219024
+~ Move `main_dlg_cur` `proe_win` 9 763 505 0 1538 1691 1016 2240 1400 219033
+~ Move `main_dlg_cur` `proe_win` 9 761 501 0 1538 1691 1016 2240 1400 219041
+~ Move `main_dlg_cur` `proe_win` 9 760 497 0 1538 1691 1016 2240 1400 219049
+~ Move `main_dlg_cur` `proe_win` 9 760 493 0 1026 1691 1016 2240 1400 219057
+~ Move `main_dlg_cur` `proe_win` 9 760 491 0 1026 1691 1016 2240 1400 219066
+~ Move `main_dlg_cur` `proe_win` 9 759 488 0 1538 1691 1016 2240 1400 219074
+~ Move `main_dlg_cur` `proe_win` 9 759 486 0 1026 1691 1016 2240 1400 219083
+~ Move `main_dlg_cur` `proe_win` 9 758 484 0 1538 1691 1016 2240 1400 219088
+~ Move `main_dlg_cur` `proe_win` 9 758 482 0 1026 1691 1016 2240 1400 219099
+~ Move `main_dlg_cur` `proe_win` 9 758 481 0 1026 1691 1016 2240 1400 219104
+~ Move `main_dlg_cur` `proe_win` 9 757 478 0 1538 1691 1016 2240 1400 219116
+~ Move `main_dlg_cur` `proe_win` 9 756 476 0 1538 1691 1016 2240 1400 219121
+~ Move `main_dlg_cur` `proe_win` 9 755 472 0 1538 1691 1016 2240 1400 219132
+~ Move `main_dlg_cur` `proe_win` 9 755 469 0 1026 1691 1016 2240 1400 219140
+~ Move `main_dlg_cur` `proe_win` 9 754 467 0 1538 1691 1016 2240 1400 219147
+~ Move `main_dlg_cur` `proe_win` 9 753 464 0 1538 1691 1016 2240 1400 219155
+~ Move `main_dlg_cur` `proe_win` 9 752 461 0 1538 1691 1016 2240 1400 219163
+~ Move `main_dlg_cur` `proe_win` 9 752 459 0 1026 1691 1016 2240 1400 219171
+~ Move `main_dlg_cur` `proe_win` 9 752 456 0 1026 1691 1016 2240 1400 219179
+~ Move `main_dlg_cur` `proe_win` 9 752 453 0 1026 1691 1016 2240 1400 219188
+~ Move `main_dlg_cur` `proe_win` 9 751 451 0 1538 1691 1016 2240 1400 219194
+~ Move `main_dlg_cur` `proe_win` 9 751 448 0 1026 1691 1016 2240 1400 219203
+~ Move `main_dlg_cur` `proe_win` 9 751 447 0 1026 1691 1016 2240 1400 219211
+~ Move `main_dlg_cur` `proe_win` 9 750 444 0 1538 1691 1016 2240 1400 219219
+~ Move `main_dlg_cur` `proe_win` 9 750 443 0 1026 1691 1016 2240 1400 219227
+~ Move `main_dlg_cur` `proe_win` 9 749 440 0 1538 1691 1016 2240 1400 219235
+~ Move `main_dlg_cur` `proe_win` 9 748 437 0 1538 1691 1016 2240 1400 219242
+~ Move `main_dlg_cur` `proe_win` 9 747 435 0 1538 1691 1016 2240 1400 219251
+~ Move `main_dlg_cur` `proe_win` 9 747 433 0 1026 1691 1016 2240 1400 219258
+~ Move `main_dlg_cur` `proe_win` 9 746 431 0 1538 1691 1016 2240 1400 219268
+~ Move `main_dlg_cur` `proe_win` 9 746 428 0 1026 1691 1016 2240 1400 219275
+~ Move `main_dlg_cur` `proe_win` 9 745 426 0 1538 1691 1016 2240 1400 219283
+~ Move `main_dlg_cur` `proe_win` 9 744 423 0 1538 1691 1016 2240 1400 219291
+~ Move `main_dlg_cur` `proe_win` 9 743 420 0 1538 1691 1016 2240 1400 219299
+~ Move `main_dlg_cur` `proe_win` 9 742 417 0 1538 1691 1016 2240 1400 219307
+~ Move `main_dlg_cur` `proe_win` 9 741 415 0 1538 1691 1016 2240 1400 219315
+~ Move `main_dlg_cur` `proe_win` 9 740 413 0 1538 1691 1016 2240 1400 219324
+~ Move `main_dlg_cur` `proe_win` 9 739 410 0 1538 1691 1016 2240 1400 219331
+~ Move `main_dlg_cur` `proe_win` 9 739 409 0 1026 1691 1016 2240 1400 219339
+~ Move `main_dlg_cur` `proe_win` 9 738 406 0 1538 1691 1016 2240 1400 219347
+~ Move `main_dlg_cur` `proe_win` 9 736 404 0 1538 1691 1016 2240 1400 219355
+~ Move `main_dlg_cur` `proe_win` 9 735 402 0 1538 1691 1016 2240 1400 219366
+~ Move `main_dlg_cur` `proe_win` 9 733 400 0 1538 1691 1016 2240 1400 219370
+~ Move `main_dlg_cur` `proe_win` 9 732 397 0 1538 1691 1016 2240 1400 219381
+~ Move `main_dlg_cur` `proe_win` 9 730 395 0 1538 1691 1016 2240 1400 219387
+~ Move `main_dlg_cur` `proe_win` 9 728 393 0 1538 1691 1016 2240 1400 219397
+~ Move `main_dlg_cur` `proe_win` 9 727 390 0 1538 1691 1016 2240 1400 219403
+~ Move `main_dlg_cur` `proe_win` 9 725 389 0 1538 1691 1016 2240 1400 219414
+~ Move `main_dlg_cur` `proe_win` 9 723 386 0 1538 1691 1016 2240 1400 219421
+~ Move `main_dlg_cur` `proe_win` 9 719 383 0 1538 1691 1016 2240 1400 219429
+~ Move `main_dlg_cur` `proe_win` 9 716 380 0 1538 1691 1016 2240 1400 219437
+~ Move `main_dlg_cur` `proe_win` 9 713 378 0 1538 1691 1016 2240 1400 219445
+~ Move `main_dlg_cur` `proe_win` 9 711 377 0 1538 1691 1016 2240 1400 219452
+~ Move `main_dlg_cur` `proe_win` 9 709 376 0 1538 1691 1016 2240 1400 219461
+~ Move `main_dlg_cur` `proe_win` 9 706 375 0 1538 1691 1016 2240 1400 219469
+~ Move `main_dlg_cur` `proe_win` 9 700 373 0 1538 1691 1016 2240 1400 219477
+~ Move `main_dlg_cur` `proe_win` 9 698 372 0 1538 1691 1016 2240 1400 219484
+~ Move `main_dlg_cur` `proe_win` 9 695 371 0 1538 1691 1016 2240 1400 219493
+~ Move `main_dlg_cur` `proe_win` 9 691 370 0 1538 1691 1016 2240 1400 219501
+~ Move `main_dlg_cur` `proe_win` 9 686 370 0 514 1691 1016 2240 1400 219509
+~ Move `main_dlg_cur` `proe_win` 9 683 369 0 1538 1691 1016 2240 1400 219517
+~ Move `main_dlg_cur` `proe_win` 9 680 369 0 514 1691 1016 2240 1400 219525
+~ Move `main_dlg_cur` `proe_win` 9 677 368 0 1538 1691 1016 2240 1400 219533
+~ Move `main_dlg_cur` `proe_win` 9 675 368 0 514 1691 1016 2240 1400 219540
+~ Move `main_dlg_cur` `proe_win` 9 672 368 0 514 1691 1016 2240 1400 219549
+~ Move `main_dlg_cur` `proe_win` 9 670 368 0 514 1691 1016 2240 1400 219557
+~ Move `main_dlg_cur` `proe_win` 9 669 368 0 514 1691 1016 2240 1400 219565
+~ Move `main_dlg_cur` `proe_win` 9 668 368 0 514 1691 1016 2240 1400 219574
+~ Move `main_dlg_cur` `proe_win` 9 667 368 0 514 1691 1016 2240 1400 219581
+~ Move `main_dlg_cur` `proe_win` 9 666 368 0 514 1691 1016 2240 1400 219589
+~ Move `main_dlg_cur` `proe_win` 9 665 368 0 514 1691 1016 2240 1400 219597
+~ Move `main_dlg_cur` `proe_win` 9 664 368 0 514 1691 1016 2240 1400 219604
+~ Move `main_dlg_cur` `proe_win` 9 663 368 0 514 1691 1016 2240 1400 219613
+~ Move `main_dlg_cur` `proe_win` 9 662 368 0 514 1691 1016 2240 1400 219621
+~ Move `main_dlg_cur` `proe_win` 9 660 368 0 514 1691 1016 2240 1400 219629
+~ Move `main_dlg_cur` `proe_win` 9 658 368 0 514 1691 1016 2240 1400 219636
+~ Move `main_dlg_cur` `proe_win` 9 656 368 0 514 1691 1016 2240 1400 219645
+~ Move `main_dlg_cur` `proe_win` 9 654 368 0 514 1691 1016 2240 1400 219653
+~ Move `main_dlg_cur` `proe_win` 9 651 368 0 514 1691 1016 2240 1400 219661
+~ Move `main_dlg_cur` `proe_win` 9 647 368 0 514 1691 1016 2240 1400 219669
+~ Move `main_dlg_cur` `proe_win` 9 644 368 0 514 1691 1016 2240 1400 219679
+~ Move `main_dlg_cur` `proe_win` 9 639 368 0 514 1691 1016 2240 1400 219684
+~ Move `main_dlg_cur` `proe_win` 9 635 368 0 514 1691 1016 2240 1400 219695
+~ Move `main_dlg_cur` `proe_win` 9 632 369 0 1538 1691 1016 2240 1400 219703
+~ Move `main_dlg_cur` `proe_win` 9 624 369 0 514 1691 1016 2240 1400 219712
+~ Move `main_dlg_cur` `proe_win` 9 620 369 0 514 1691 1016 2240 1400 219719
+~ Move `main_dlg_cur` `proe_win` 9 616 369 0 514 1691 1016 2240 1400 219727
+~ Move `main_dlg_cur` `proe_win` 9 614 369 0 514 1691 1016 2240 1400 219735
+~ Move `main_dlg_cur` `proe_win` 9 611 369 0 514 1691 1016 2240 1400 219743
+~ Move `main_dlg_cur` `proe_win` 9 609 369 0 514 1691 1016 2240 1400 219751
+~ Move `main_dlg_cur` `proe_win` 9 606 369 0 514 1691 1016 2240 1400 219759
+~ Move `main_dlg_cur` `proe_win` 9 604 369 0 514 1691 1016 2240 1400 219767
+~ Move `main_dlg_cur` `proe_win` 9 602 369 0 514 1691 1016 2240 1400 219775
+~ Move `main_dlg_cur` `proe_win` 9 601 369 0 514 1691 1016 2240 1400 219783
+~ Move `main_dlg_cur` `proe_win` 9 600 369 0 514 1691 1016 2240 1400 219791
+~ Move `main_dlg_cur` `proe_win` 9 599 369 0 514 1691 1016 2240 1400 219799
+~ Move `main_dlg_cur` `proe_win` 9 598 369 0 514 1691 1016 2240 1400 219815
+~ Move `main_dlg_cur` `proe_win` 9 597 369 0 514 1691 1016 2240 1400 219824
+~ Move `main_dlg_cur` `proe_win` 9 596 369 0 514 1691 1016 2240 1400 219831
+~ Move `main_dlg_cur` `proe_win` 9 595 369 0 514 1691 1016 2240 1400 219840
+~ Move `main_dlg_cur` `proe_win` 9 594 369 0 514 1691 1016 2240 1400 219847
+~ Move `main_dlg_cur` `proe_win` 9 593 369 0 514 1691 1016 2240 1400 219880
+~ Move `main_dlg_cur` `proe_win` 9 595 369 0 514 1691 1016 2240 1400 220058
+~ Move `main_dlg_cur` `proe_win` 9 598 369 0 514 1691 1016 2240 1400 220065
+~ Move `main_dlg_cur` `proe_win` 9 602 369 0 514 1691 1016 2240 1400 220073
+~ Move `main_dlg_cur` `proe_win` 9 606 368 0 1538 1691 1016 2240 1400 220082
+~ Move `main_dlg_cur` `proe_win` 9 611 367 0 1538 1691 1016 2240 1400 220090
+~ Move `main_dlg_cur` `proe_win` 9 616 367 0 514 1691 1016 2240 1400 220097
+~ Move `main_dlg_cur` `proe_win` 9 621 366 0 1538 1691 1016 2240 1400 220105
+~ Move `main_dlg_cur` `proe_win` 9 625 365 0 1538 1691 1016 2240 1400 220113
+~ Move `main_dlg_cur` `proe_win` 9 629 365 0 514 1691 1016 2240 1400 220121
+~ Move `main_dlg_cur` `proe_win` 9 632 365 0 514 1691 1016 2240 1400 220130
+~ Move `main_dlg_cur` `proe_win` 9 635 364 0 1538 1691 1016 2240 1400 220137
+~ Move `main_dlg_cur` `proe_win` 9 639 364 0 514 1691 1016 2240 1400 220145
+~ Move `main_dlg_cur` `proe_win` 9 641 363 0 1538 1691 1016 2240 1400 220153
+~ Move `main_dlg_cur` `proe_win` 9 645 363 0 514 1691 1016 2240 1400 220161
+~ Move `main_dlg_cur` `proe_win` 9 648 363 0 514 1691 1016 2240 1400 220168
+~ Move `main_dlg_cur` `proe_win` 9 651 362 0 1538 1691 1016 2240 1400 220177
+~ Move `main_dlg_cur` `proe_win` 9 655 362 0 514 1691 1016 2240 1400 220185
+~ Move `main_dlg_cur` `proe_win` 9 657 362 0 514 1691 1016 2240 1400 220193
+~ Move `main_dlg_cur` `proe_win` 9 660 361 0 1538 1691 1016 2240 1400 220200
+~ Move `main_dlg_cur` `proe_win` 9 662 361 0 514 1691 1016 2240 1400 220209
+~ Move `main_dlg_cur` `proe_win` 9 667 361 0 514 1691 1016 2240 1400 220217
+~ Move `main_dlg_cur` `proe_win` 9 669 361 0 514 1691 1016 2240 1400 220225
+~ Move `main_dlg_cur` `proe_win` 9 671 361 0 514 1691 1016 2240 1400 220233
+~ Move `main_dlg_cur` `proe_win` 9 674 361 0 514 1691 1016 2240 1400 220241
+~ Move `main_dlg_cur` `proe_win` 9 677 360 0 1538 1691 1016 2240 1400 220249
+~ Move `main_dlg_cur` `proe_win` 9 679 360 0 514 1691 1016 2240 1400 220258
+~ Move `main_dlg_cur` `proe_win` 9 682 360 0 514 1691 1016 2240 1400 220265
+~ Move `main_dlg_cur` `proe_win` 9 685 359 0 1538 1691 1016 2240 1400 220276
+~ Move `main_dlg_cur` `proe_win` 9 690 359 0 514 1691 1016 2240 1400 220284
+~ Move `main_dlg_cur` `proe_win` 9 694 359 0 514 1691 1016 2240 1400 220291
+~ Move `main_dlg_cur` `proe_win` 9 699 358 0 1538 1691 1016 2240 1400 220299
+~ Move `main_dlg_cur` `proe_win` 9 704 357 0 1538 1691 1016 2240 1400 220307
+~ Move `main_dlg_cur` `proe_win` 9 709 357 0 514 1691 1016 2240 1400 220316
+~ Move `main_dlg_cur` `proe_win` 9 714 357 0 514 1691 1016 2240 1400 220323
+~ Move `main_dlg_cur` `proe_win` 9 719 357 0 514 1691 1016 2240 1400 220331
+~ Move `main_dlg_cur` `proe_win` 9 724 357 0 514 1691 1016 2240 1400 220339
+~ Move `main_dlg_cur` `proe_win` 9 733 357 0 514 1691 1016 2240 1400 220346
+~ Move `main_dlg_cur` `proe_win` 9 740 357 0 514 1691 1016 2240 1400 220356
+~ Move `main_dlg_cur` `proe_win` 9 746 357 0 514 1691 1016 2240 1400 220364
+~ Move `main_dlg_cur` `proe_win` 9 751 357 0 514 1691 1016 2240 1400 220371
+~ Move `main_dlg_cur` `proe_win` 9 758 357 0 514 1691 1016 2240 1400 220379
+~ Move `main_dlg_cur` `proe_win` 9 763 357 0 514 1691 1016 2240 1400 220386
+~ Move `main_dlg_cur` `proe_win` 9 768 357 0 514 1691 1016 2240 1400 220395
+~ Move `main_dlg_cur` `proe_win` 9 773 357 0 514 1691 1016 2240 1400 220402
+~ Move `main_dlg_cur` `proe_win` 9 779 357 0 514 1691 1016 2240 1400 220411
+~ Move `main_dlg_cur` `proe_win` 9 785 358 0 1538 1691 1016 2240 1400 220419
+~ Move `main_dlg_cur` `proe_win` 9 788 358 0 514 1691 1016 2240 1400 220427
+~ Move `main_dlg_cur` `proe_win` 9 793 359 0 1538 1691 1016 2240 1400 220435
+~ Move `main_dlg_cur` `proe_win` 9 797 360 0 1538 1691 1016 2240 1400 220443
+~ Move `main_dlg_cur` `proe_win` 9 804 361 0 1538 1691 1016 2240 1400 220451
+~ Move `main_dlg_cur` `proe_win` 9 809 363 0 1538 1691 1016 2240 1400 220458
+~ Move `main_dlg_cur` `proe_win` 9 814 364 0 1538 1691 1016 2240 1400 220467
+~ Move `main_dlg_cur` `proe_win` 9 817 365 0 1538 1691 1016 2240 1400 220474
+~ Move `main_dlg_cur` `proe_win` 9 823 367 0 1538 1691 1016 2240 1400 220483
+~ Move `main_dlg_cur` `proe_win` 9 830 369 0 1538 1691 1016 2240 1400 220490
+~ Move `main_dlg_cur` `proe_win` 9 836 372 0 1538 1691 1016 2240 1400 220499
+~ Move `main_dlg_cur` `proe_win` 9 844 374 0 1538 1691 1016 2240 1400 220508
+~ Move `main_dlg_cur` `proe_win` 9 849 376 0 1538 1691 1016 2240 1400 220515
+~ Move `main_dlg_cur` `proe_win` 9 855 378 0 1538 1691 1016 2240 1400 220523
+~ Move `main_dlg_cur` `proe_win` 9 863 382 0 1538 1691 1016 2240 1400 220531
+~ Move `main_dlg_cur` `proe_win` 9 870 384 0 1538 1691 1016 2240 1400 220539
+~ Move `main_dlg_cur` `proe_win` 9 877 387 0 1538 1691 1016 2240 1400 220547
+~ Move `main_dlg_cur` `proe_win` 9 884 390 0 1538 1691 1016 2240 1400 220555
+~ Move `main_dlg_cur` `proe_win` 9 888 392 0 1538 1691 1016 2240 1400 220565
+~ Move `main_dlg_cur` `proe_win` 9 892 394 0 1538 1691 1016 2240 1400 220571
+~ Move `main_dlg_cur` `proe_win` 9 896 396 0 1538 1691 1016 2240 1400 220581
+~ Move `main_dlg_cur` `proe_win` 9 905 400 0 1538 1691 1016 2240 1400 220586
+~ Move `main_dlg_cur` `proe_win` 9 910 402 0 1538 1691 1016 2240 1400 220597
+~ Move `main_dlg_cur` `proe_win` 9 913 404 0 1538 1691 1016 2240 1400 220605
+~ Move `main_dlg_cur` `proe_win` 9 918 407 0 1538 1691 1016 2240 1400 220612
+~ Move `main_dlg_cur` `proe_win` 9 924 410 0 1538 1691 1016 2240 1400 220620
+~ Move `main_dlg_cur` `proe_win` 9 928 412 0 1538 1691 1016 2240 1400 220628
+~ Move `main_dlg_cur` `proe_win` 9 932 414 0 1538 1691 1016 2240 1400 220637
+~ Move `main_dlg_cur` `proe_win` 9 934 416 0 1538 1691 1016 2240 1400 220645
+~ Move `main_dlg_cur` `proe_win` 9 939 419 0 1538 1691 1016 2240 1400 220653
+~ Move `main_dlg_cur` `proe_win` 9 945 422 0 1538 1691 1016 2240 1400 220660
+~ Move `main_dlg_cur` `proe_win` 9 949 426 0 1538 1691 1016 2240 1400 220668
+~ Move `main_dlg_cur` `proe_win` 9 955 428 0 1538 1691 1016 2240 1400 220677
+~ Move `main_dlg_cur` `proe_win` 9 957 430 0 1538 1691 1016 2240 1400 220685
+~ Move `main_dlg_cur` `proe_win` 9 963 433 0 1538 1691 1016 2240 1400 220693
+~ Move `main_dlg_cur` `proe_win` 9 968 436 0 1538 1691 1016 2240 1400 220701
+~ Move `main_dlg_cur` `proe_win` 9 972 438 0 1538 1691 1016 2240 1400 220709
+~ Move `main_dlg_cur` `proe_win` 9 976 440 0 1538 1691 1016 2240 1400 220717
+~ Move `main_dlg_cur` `proe_win` 9 979 442 0 1538 1691 1016 2240 1400 220725
+~ Move `main_dlg_cur` `proe_win` 9 980 443 0 1538 1691 1016 2240 1400 220734
+~ Move `main_dlg_cur` `proe_win` 9 982 443 0 514 1691 1016 2240 1400 220741
+~ Move `main_dlg_cur` `proe_win` 9 984 444 0 1538 1691 1016 2240 1400 220749
+~ Move `main_dlg_cur` `proe_win` 9 985 446 0 1538 1691 1016 2240 1400 220757
+~ Move `main_dlg_cur` `proe_win` 9 987 447 0 1538 1691 1016 2240 1400 220765
+~ Move `main_dlg_cur` `proe_win` 9 988 447 0 514 1691 1016 2240 1400 220773
+~ Move `main_dlg_cur` `proe_win` 9 989 448 0 1538 1691 1016 2240 1400 220781
+~ Move `main_dlg_cur` `proe_win` 9 990 449 0 1538 1691 1016 2240 1400 220789
+~ Move `main_dlg_cur` `proe_win` 9 991 450 0 1538 1691 1016 2240 1400 220798
+~ Move `main_dlg_cur` `proe_win` 9 992 450 0 514 1691 1016 2240 1400 220814
+~ Move `main_dlg_cur` `proe_win` 9 990 450 0 514 1691 1016 2240 1400 221031
+~ Move `main_dlg_cur` `proe_win` 9 985 450 0 514 1691 1016 2240 1400 221040
+~ Move `main_dlg_cur` `proe_win` 9 979 450 0 514 1691 1016 2240 1400 221048
+~ Move `main_dlg_cur` `proe_win` 9 967 449 0 1538 1691 1016 2240 1400 221055
+~ Move `main_dlg_cur` `proe_win` 9 958 447 0 1538 1691 1016 2240 1400 221063
+~ Move `main_dlg_cur` `proe_win` 9 950 447 0 514 1691 1016 2240 1400 221071
+~ Move `main_dlg_cur` `proe_win` 9 937 447 0 514 1691 1016 2240 1400 221078
+~ Move `main_dlg_cur` `proe_win` 9 927 446 0 1538 1691 1016 2240 1400 221087
+~ Move `main_dlg_cur` `proe_win` 9 911 443 0 1538 1691 1016 2240 1400 221095
+~ Move `main_dlg_cur` `proe_win` 9 899 441 0 1538 1691 1016 2240 1400 221103
+~ Move `main_dlg_cur` `proe_win` 9 890 440 0 1538 1691 1016 2240 1400 221111
+~ Move `main_dlg_cur` `proe_win` 9 867 435 0 1538 1691 1016 2240 1400 221120
+~ Move `main_dlg_cur` `proe_win` 9 857 433 0 1538 1691 1016 2240 1400 221129
+~ Move `main_dlg_cur` `proe_win` 9 840 427 0 1538 1691 1016 2240 1400 221135
+~ Move `main_dlg_cur` `proe_win` 9 829 424 0 1538 1691 1016 2240 1400 221145
+~ Move `main_dlg_cur` `proe_win` 9 819 422 0 1538 1691 1016 2240 1400 221151
+~ Move `main_dlg_cur` `proe_win` 9 815 420 0 1538 1691 1016 2240 1400 221162
+~ Move `main_dlg_cur` `proe_win` 9 808 418 0 1538 1691 1016 2240 1400 221168
+~ Move `main_dlg_cur` `proe_win` 9 802 416 0 1538 1691 1016 2240 1400 221177
+~ Move `main_dlg_cur` `proe_win` 9 801 415 0 1538 1691 1016 2240 1400 221185
+~ Move `main_dlg_cur` `proe_win` 9 798 414 0 1538 1691 1016 2240 1400 221193
+~ Move `main_dlg_cur` `proe_win` 9 796 412 0 1538 1691 1016 2240 1400 221200
+~ Move `main_dlg_cur` `proe_win` 9 794 411 0 1538 1691 1016 2240 1400 221218
+~ Move `main_dlg_cur` `proe_win` 9 793 411 0 514 1691 1016 2240 1400 221225
+~ Move `main_dlg_cur` `proe_win` 9 792 410 0 1538 1691 1016 2240 1400 221241
+~ Move `main_dlg_cur` `proe_win` 9 791 410 0 514 1691 1016 2240 1400 221249
+~ Move `main_dlg_cur` `proe_win` 9 790 408 0 1538 1691 1016 2240 1400 221256
+~ Move `main_dlg_cur` `proe_win` 9 788 408 0 514 1691 1016 2240 1400 221265
+~ Move `main_dlg_cur` `proe_win` 9 787 407 0 1538 1691 1016 2240 1400 221273
+~ Move `main_dlg_cur` `proe_win` 9 786 406 0 1538 1691 1016 2240 1400 221281
+~ Move `main_dlg_cur` `proe_win` 9 784 405 0 1538 1691 1016 2240 1400 221289
+~ Move `main_dlg_cur` `proe_win` 9 782 404 0 1538 1691 1016 2240 1400 221297
+~ Move `main_dlg_cur` `proe_win` 9 780 403 0 1538 1691 1016 2240 1400 221305
+~ Move `main_dlg_cur` `proe_win` 9 779 402 0 1538 1691 1016 2240 1400 221313
+~ Move `main_dlg_cur` `proe_win` 9 777 401 0 1538 1691 1016 2240 1400 221321
+~ Move `main_dlg_cur` `proe_win` 9 775 400 0 1538 1691 1016 2240 1400 221329
+~ Move `main_dlg_cur` `proe_win` 9 773 399 0 1538 1691 1016 2240 1400 221336
+~ Move `main_dlg_cur` `proe_win` 9 771 398 0 1538 1691 1016 2240 1400 221345
+~ Move `main_dlg_cur` `proe_win` 9 769 397 0 1538 1691 1016 2240 1400 221353
+~ Move `main_dlg_cur` `proe_win` 9 768 396 0 1538 1691 1016 2240 1400 221369
+~ Move `main_dlg_cur` `proe_win` 9 766 396 0 514 1691 1016 2240 1400 221376
+~ Move `main_dlg_cur` `proe_win` 9 765 396 0 514 1691 1016 2240 1400 221410
+~ Move `main_dlg_cur` `proe_win` 9 764 396 0 514 1691 1016 2240 1400 221426
+~ Move `main_dlg_cur` `proe_win` 9 762 396 0 514 1691 1016 2240 1400 221449
+~ Move `main_dlg_cur` `proe_win` 9 760 396 0 514 1691 1016 2240 1400 221465
+~ Move `main_dlg_cur` `proe_win` 9 758 396 0 514 1691 1016 2240 1400 221475
+~ Move `main_dlg_cur` `proe_win` 9 756 395 0 1538 1691 1016 2240 1400 221485
+~ Move `main_dlg_cur` `proe_win` 9 754 395 0 514 1691 1016 2240 1400 221492
+~ Move `main_dlg_cur` `proe_win` 9 753 395 0 514 1691 1016 2240 1400 221500
+~ Move `main_dlg_cur` `proe_win` 9 750 395 0 514 1691 1016 2240 1400 221507
+~ Move `main_dlg_cur` `proe_win` 9 749 395 0 514 1691 1016 2240 1400 221516
+~ Move `main_dlg_cur` `proe_win` 9 747 395 0 514 1691 1016 2240 1400 221522
+~ Move `main_dlg_cur` `proe_win` 9 746 395 0 514 1691 1016 2240 1400 221531
+~ Move `main_dlg_cur` `proe_win` 9 744 394 0 1538 1691 1016 2240 1400 221539
+~ Move `main_dlg_cur` `proe_win` 9 743 394 0 514 1691 1016 2240 1400 221547
+~ Move `main_dlg_cur` `proe_win` 9 741 394 0 514 1691 1016 2240 1400 221555
+~ Move `main_dlg_cur` `proe_win` 9 739 394 0 514 1691 1016 2240 1400 221563
+~ Move `main_dlg_cur` `proe_win` 9 738 394 0 514 1691 1016 2240 1400 221571
+~ Move `main_dlg_cur` `proe_win` 9 735 394 0 514 1691 1016 2240 1400 221580
+~ Move `main_dlg_cur` `proe_win` 9 734 394 0 514 1691 1016 2240 1400 221588
+~ Move `main_dlg_cur` `proe_win` 9 729 394 0 514 1691 1016 2240 1400 221595
+~ Move `main_dlg_cur` `proe_win` 9 726 395 0 1538 1691 1016 2240 1400 221603
+~ Move `main_dlg_cur` `proe_win` 9 724 396 0 1538 1691 1016 2240 1400 221611
+~ Move `main_dlg_cur` `proe_win` 9 721 396 0 514 1691 1016 2240 1400 221620
+~ Move `main_dlg_cur` `proe_win` 9 719 397 0 1538 1691 1016 2240 1400 221627
+~ Move `main_dlg_cur` `proe_win` 9 715 397 0 514 1691 1016 2240 1400 221635
+~ Move `main_dlg_cur` `proe_win` 9 713 397 0 514 1691 1016 2240 1400 221643
+~ Move `main_dlg_cur` `proe_win` 9 712 397 0 514 1691 1016 2240 1400 221651
+~ Move `main_dlg_cur` `proe_win` 9 709 398 0 1538 1691 1016 2240 1400 221659
+~ Move `main_dlg_cur` `proe_win` 9 708 398 0 514 1691 1016 2240 1400 221668
+~ Move `main_dlg_cur` `proe_win` 9 707 399 0 1538 1691 1016 2240 1400 221675
+~ Move `main_dlg_cur` `proe_win` 9 706 399 0 514 1691 1016 2240 1400 221683
+~ Move `main_dlg_cur` `proe_win` 9 705 399 0 514 1691 1016 2240 1400 221701
+~ Move `main_dlg_cur` `proe_win` 9 704 399 0 514 1691 1016 2240 1400 221719
+~ Move `main_dlg_cur` `proe_win` 9 704 400 0 1026 1691 1016 2240 1400 221723
+~ Move `main_dlg_cur` `proe_win` 9 703 400 0 514 1691 1016 2240 1400 221739
+~ Move `main_dlg_cur` `proe_win` 9 702 400 0 514 1691 1016 2240 1400 221750
+~ Move `main_dlg_cur` `proe_win` 9 701 400 0 514 1691 1016 2240 1400 221756
+~ Move `main_dlg_cur` `proe_win` 9 699 400 0 514 1691 1016 2240 1400 221774
+~ Move `main_dlg_cur` `proe_win` 9 698 400 0 514 1691 1016 2240 1400 221782
+~ Move `main_dlg_cur` `proe_win` 9 695 400 0 514 1691 1016 2240 1400 221790
+~ Move `main_dlg_cur` `proe_win` 9 694 401 0 1538 1691 1016 2240 1400 221797
+~ Move `main_dlg_cur` `proe_win` 9 690 401 0 514 1691 1016 2240 1400 221806
+~ Move `main_dlg_cur` `proe_win` 9 687 401 0 514 1691 1016 2240 1400 221812
+~ Move `main_dlg_cur` `proe_win` 9 681 402 0 1538 1691 1016 2240 1400 221821
+~ Move `main_dlg_cur` `proe_win` 9 676 405 0 1538 1691 1016 2240 1400 221829
+~ Move `main_dlg_cur` `proe_win` 9 669 407 0 1538 1691 1016 2240 1400 221838
+~ Move `main_dlg_cur` `proe_win` 9 663 409 0 1538 1691 1016 2240 1400 221845
+~ Move `main_dlg_cur` `proe_win` 9 658 412 0 1538 1691 1016 2240 1400 221852
+~ Move `main_dlg_cur` `proe_win` 9 654 414 0 1538 1691 1016 2240 1400 221861
+~ Move `main_dlg_cur` `proe_win` 9 648 417 0 1538 1691 1016 2240 1400 221869
+~ Move `main_dlg_cur` `proe_win` 9 646 418 0 1538 1691 1016 2240 1400 221877
+~ Move `main_dlg_cur` `proe_win` 9 642 421 0 1538 1691 1016 2240 1400 221885
+~ Move `main_dlg_cur` `proe_win` 9 638 423 0 1538 1691 1016 2240 1400 221894
+~ Move `main_dlg_cur` `proe_win` 9 635 425 0 1538 1691 1016 2240 1400 221902
+~ Move `main_dlg_cur` `proe_win` 9 632 426 0 1538 1691 1016 2240 1400 221910
+~ Move `main_dlg_cur` `proe_win` 9 631 427 0 1538 1691 1016 2240 1400 221917
+~ Move `main_dlg_cur` `proe_win` 9 628 429 0 1538 1691 1016 2240 1400 221925
+~ Move `main_dlg_cur` `proe_win` 9 627 429 0 514 1691 1016 2240 1400 221934
+~ Move `main_dlg_cur` `proe_win` 9 626 430 0 1538 1691 1016 2240 1400 221942
+~ Move `main_dlg_cur` `proe_win` 9 625 431 0 1538 1691 1016 2240 1400 221949
+~ Move `main_dlg_cur` `proe_win` 9 624 431 0 514 1691 1016 2240 1400 221958
+~ Move `main_dlg_cur` `proe_win` 9 624 432 0 1026 1691 1016 2240 1400 221965
+~ Move `main_dlg_cur` `proe_win` 9 623 432 0 514 1691 1016 2240 1400 221982
+~ Move `main_dlg_cur` `proe_win` 9 623 433 0 1026 1691 1016 2240 1400 222007
+~ Move `main_dlg_cur` `proe_win` 9 622 434 0 1538 1691 1016 2240 1400 222021
+~ Move `main_dlg_cur` `proe_win` 9 622 436 0 1026 1691 1016 2240 1400 222031
+~ Move `main_dlg_cur` `proe_win` 9 621 439 0 1538 1691 1016 2240 1400 222037
+~ Move `main_dlg_cur` `proe_win` 9 621 441 0 1026 1691 1016 2240 1400 222048
+~ Move `main_dlg_cur` `proe_win` 9 621 444 0 1026 1691 1016 2240 1400 222053
+~ Move `main_dlg_cur` `proe_win` 9 621 447 0 1026 1691 1016 2240 1400 222063
+~ Move `main_dlg_cur` `proe_win` 9 621 450 0 1026 1691 1016 2240 1400 222073
+~ Move `main_dlg_cur` `proe_win` 9 621 452 0 1026 1691 1016 2240 1400 222079
+~ Move `main_dlg_cur` `proe_win` 9 624 458 0 1538 1691 1016 2240 1400 222087
+~ Move `main_dlg_cur` `proe_win` 9 627 460 0 1538 1691 1016 2240 1400 222095
+~ Move `main_dlg_cur` `proe_win` 9 630 465 0 1538 1691 1016 2240 1400 222103
+~ Move `main_dlg_cur` `proe_win` 9 636 469 0 1538 1691 1016 2240 1400 222111
+~ Move `main_dlg_cur` `proe_win` 9 639 471 0 1538 1691 1016 2240 1400 222119
+~ Move `main_dlg_cur` `proe_win` 9 644 473 0 1538 1691 1016 2240 1400 222127
+~ Move `main_dlg_cur` `proe_win` 9 649 476 0 1538 1691 1016 2240 1400 222134
+~ Move `main_dlg_cur` `proe_win` 9 653 478 0 1538 1691 1016 2240 1400 222143
+~ Move `main_dlg_cur` `proe_win` 9 657 479 0 1538 1691 1016 2240 1400 222151
+~ Move `main_dlg_cur` `proe_win` 9 660 479 0 514 1691 1016 2240 1400 222159
+~ Move `main_dlg_cur` `proe_win` 9 661 480 0 1538 1691 1016 2240 1400 222167
+~ Move `main_dlg_cur` `proe_win` 9 662 480 0 514 1691 1016 2240 1400 222175
+~ Move `main_dlg_cur` `proe_win` 9 663 480 0 514 1691 1016 2240 1400 222272
+~ MButtonDisarm `main_dlg_cur` `proe_win` 9 663 480 0 0 1691 1016 2240 1400 222312
+~ Close `main_dlg_cur` `main_dlg_cur`
+!Command ProCmdWinOSCloseAsyn was pushed from the software.
+!Command ProCmdWinClose was pushed from the software.
+!MT_CUST - Applied settings for mode # 6 : MT Asm Design
+~ MButtonArm `main_dlg_cur` `proe_win` 9 889 691 0 2 1819 1021 2240 1400 225329
+~ Move `main_dlg_cur` `proe_win` 9 889 690 0 1026 1819 1021 2240 1400 225385
+~ Move `main_dlg_cur` `proe_win` 9 889 687 0 1026 1819 1021 2240 1400 225393
+~ Move `main_dlg_cur` `proe_win` 9 889 683 0 1026 1819 1021 2240 1400 225400
+~ Move `main_dlg_cur` `proe_win` 9 889 681 0 1026 1819 1021 2240 1400 225409
+~ Move `main_dlg_cur` `proe_win` 9 889 677 0 1026 1819 1021 2240 1400 225417
+~ Move `main_dlg_cur` `proe_win` 9 889 674 0 1026 1819 1021 2240 1400 225424
+~ Move `main_dlg_cur` `proe_win` 9 889 670 0 1026 1819 1021 2240 1400 225432
+~ Move `main_dlg_cur` `proe_win` 9 889 665 0 1026 1819 1021 2240 1400 225441
+~ Move `main_dlg_cur` `proe_win` 9 890 661 0 1538 1819 1021 2240 1400 225449
+~ Move `main_dlg_cur` `proe_win` 9 891 656 0 1538 1819 1021 2240 1400 225457
+~ Move `main_dlg_cur` `proe_win` 9 892 648 0 1538 1819 1021 2240 1400 225465
+~ Move `main_dlg_cur` `proe_win` 9 893 643 0 1538 1819 1021 2240 1400 225473
+~ Move `main_dlg_cur` `proe_win` 9 895 639 0 1538 1819 1021 2240 1400 225481
+~ Move `main_dlg_cur` `proe_win` 9 896 635 0 1538 1819 1021 2240 1400 225488
+~ Move `main_dlg_cur` `proe_win` 9 897 631 0 1538 1819 1021 2240 1400 225496
+~ Move `main_dlg_cur` `proe_win` 9 898 626 0 1538 1819 1021 2240 1400 225504
+~ Move `main_dlg_cur` `proe_win` 9 899 622 0 1538 1819 1021 2240 1400 225513
+~ Move `main_dlg_cur` `proe_win` 9 901 619 0 1538 1819 1021 2240 1400 225521
+~ Move `main_dlg_cur` `proe_win` 9 902 616 0 1538 1819 1021 2240 1400 225528
+~ Move `main_dlg_cur` `proe_win` 9 903 613 0 1538 1819 1021 2240 1400 225536
+~ Move `main_dlg_cur` `proe_win` 9 905 611 0 1538 1819 1021 2240 1400 225545
+~ Move `main_dlg_cur` `proe_win` 9 905 609 0 1026 1819 1021 2240 1400 225552
+~ Move `main_dlg_cur` `proe_win` 9 907 608 0 1538 1819 1021 2240 1400 225562
+~ Move `main_dlg_cur` `proe_win` 9 907 607 0 1026 1819 1021 2240 1400 225569
+~ Move `main_dlg_cur` `proe_win` 9 909 606 0 1538 1819 1021 2240 1400 225579
+~ Move `main_dlg_cur` `proe_win` 9 909 604 0 1026 1819 1021 2240 1400 225584
+~ Move `main_dlg_cur` `proe_win` 9 910 604 0 514 1819 1021 2240 1400 225594
+~ Move `main_dlg_cur` `proe_win` 9 912 602 0 1538 1819 1021 2240 1400 225601
+~ Move `main_dlg_cur` `proe_win` 9 912 601 0 1026 1819 1021 2240 1400 225611
+~ Move `main_dlg_cur` `proe_win` 9 914 600 0 1538 1819 1021 2240 1400 225619
+~ Move `main_dlg_cur` `proe_win` 9 916 598 0 1538 1819 1021 2240 1400 225626
+~ Move `main_dlg_cur` `proe_win` 9 919 596 0 1538 1819 1021 2240 1400 225634
+~ Move `main_dlg_cur` `proe_win` 9 923 594 0 1538 1819 1021 2240 1400 225643
+~ Move `main_dlg_cur` `proe_win` 9 927 592 0 1538 1819 1021 2240 1400 225651
+~ Move `main_dlg_cur` `proe_win` 9 934 589 0 1538 1819 1021 2240 1400 225659
+~ Move `main_dlg_cur` `proe_win` 9 941 586 0 1538 1819 1021 2240 1400 225667
+~ Move `main_dlg_cur` `proe_win` 9 953 583 0 1538 1819 1021 2240 1400 225675
+~ Move `main_dlg_cur` `proe_win` 9 959 581 0 1538 1819 1021 2240 1400 225683
+~ Move `main_dlg_cur` `proe_win` 9 969 579 0 1538 1819 1021 2240 1400 225691
+~ Move `main_dlg_cur` `proe_win` 9 974 579 0 514 1819 1021 2240 1400 225699
+~ Move `main_dlg_cur` `proe_win` 9 989 576 0 1538 1819 1021 2240 1400 225707
+~ Move `main_dlg_cur` `proe_win` 9 994 575 0 1538 1819 1021 2240 1400 225714
+~ Move `main_dlg_cur` `proe_win` 9 1004 575 0 514 1819 1021 2240 1400 225723
+~ Move `main_dlg_cur` `proe_win` 9 1010 575 0 514 1819 1021 2240 1400 225731
+~ Move `main_dlg_cur` `proe_win` 9 1015 575 0 514 1819 1021 2240 1400 225739
+~ Move `main_dlg_cur` `proe_win` 9 1018 575 0 514 1819 1021 2240 1400 225747
+~ Move `main_dlg_cur` `proe_win` 9 1019 575 0 514 1819 1021 2240 1400 225763
+~ Move `main_dlg_cur` `proe_win` 9 1020 575 0 514 1819 1021 2240 1400 225779
+~ Move `main_dlg_cur` `proe_win` 9 1020 576 0 1026 1819 1021 2240 1400 225795
+~ Move `main_dlg_cur` `proe_win` 9 1021 577 0 1538 1819 1021 2240 1400 225811
+~ Move `main_dlg_cur` `proe_win` 9 1022 578 0 1538 1819 1021 2240 1400 225827
+~ Move `main_dlg_cur` `proe_win` 9 1022 579 0 1026 1819 1021 2240 1400 225851
+~ Move `main_dlg_cur` `proe_win` 9 1023 580 0 1538 1819 1021 2240 1400 225858
+~ Move `main_dlg_cur` `proe_win` 9 1024 581 0 1538 1819 1021 2240 1400 225875
+~ Move `main_dlg_cur` `proe_win` 9 1024 582 0 1026 1819 1021 2240 1400 225885
+~ Move `main_dlg_cur` `proe_win` 9 1024 583 0 1026 1819 1021 2240 1400 225892
+~ Move `main_dlg_cur` `proe_win` 9 1025 586 0 1538 1819 1021 2240 1400 225900
+~ Move `main_dlg_cur` `proe_win` 9 1026 589 0 1538 1819 1021 2240 1400 225909
+~ Move `main_dlg_cur` `proe_win` 9 1027 592 0 1538 1819 1021 2240 1400 225917
+~ Move `main_dlg_cur` `proe_win` 9 1028 595 0 1538 1819 1021 2240 1400 225926
+~ Move `main_dlg_cur` `proe_win` 9 1028 598 0 1026 1819 1021 2240 1400 225934
+~ Move `main_dlg_cur` `proe_win` 9 1029 602 0 1538 1819 1021 2240 1400 225941
+~ Move `main_dlg_cur` `proe_win` 9 1029 606 0 1026 1819 1021 2240 1400 225948
+~ Move `main_dlg_cur` `proe_win` 9 1029 612 0 1026 1819 1021 2240 1400 225958
+~ Move `main_dlg_cur` `proe_win` 9 1029 615 0 1026 1819 1021 2240 1400 225965
+~ Move `main_dlg_cur` `proe_win` 9 1029 619 0 1026 1819 1021 2240 1400 225973
+~ Move `main_dlg_cur` `proe_win` 9 1029 625 0 1026 1819 1021 2240 1400 225981
+~ Move `main_dlg_cur` `proe_win` 9 1029 633 0 1026 1819 1021 2240 1400 225989
+~ Move `main_dlg_cur` `proe_win` 9 1029 641 0 1026 1819 1021 2240 1400 225998
+~ Move `main_dlg_cur` `proe_win` 9 1029 646 0 1026 1819 1021 2240 1400 226006
+~ Move `main_dlg_cur` `proe_win` 9 1028 653 0 1538 1819 1021 2240 1400 226013
+~ Move `main_dlg_cur` `proe_win` 9 1028 657 0 1026 1819 1021 2240 1400 226021
+~ Move `main_dlg_cur` `proe_win` 9 1027 662 0 1538 1819 1021 2240 1400 226028
+~ Move `main_dlg_cur` `proe_win` 9 1027 665 0 1026 1819 1021 2240 1400 226037
+~ Move `main_dlg_cur` `proe_win` 9 1026 668 0 1538 1819 1021 2240 1400 226045
+~ Move `main_dlg_cur` `proe_win` 9 1025 670 0 1538 1819 1021 2240 1400 226052
+~ Move `main_dlg_cur` `proe_win` 9 1024 671 0 1538 1819 1021 2240 1400 226060
+~ Move `main_dlg_cur` `proe_win` 9 1024 672 0 1026 1819 1021 2240 1400 226068
+~ Move `main_dlg_cur` `proe_win` 9 1023 672 0 514 1819 1021 2240 1400 226125
+~ Move `main_dlg_cur` `proe_win` 9 1021 671 0 1538 1819 1021 2240 1400 226132
+~ Move `main_dlg_cur` `proe_win` 9 1017 670 0 1538 1819 1021 2240 1400 226143
+~ Move `main_dlg_cur` `proe_win` 9 1011 668 0 1538 1819 1021 2240 1400 226149
+~ Move `main_dlg_cur` `proe_win` 9 1005 667 0 1538 1819 1021 2240 1400 226158
+~ Move `main_dlg_cur` `proe_win` 9 998 665 0 1538 1819 1021 2240 1400 226165
+~ Move `main_dlg_cur` `proe_win` 9 992 663 0 1538 1819 1021 2240 1400 226176
+~ Move `main_dlg_cur` `proe_win` 9 985 660 0 1538 1819 1021 2240 1400 226181
+~ Move `main_dlg_cur` `proe_win` 9 976 658 0 1538 1819 1021 2240 1400 226191
+~ Move `main_dlg_cur` `proe_win` 9 970 656 0 1538 1819 1021 2240 1400 226197
+~ Move `main_dlg_cur` `proe_win` 9 965 655 0 1538 1819 1021 2240 1400 226207
+~ Move `main_dlg_cur` `proe_win` 9 961 653 0 1538 1819 1021 2240 1400 226215
+~ Move `main_dlg_cur` `proe_win` 9 955 650 0 1538 1819 1021 2240 1400 226224
+~ Move `main_dlg_cur` `proe_win` 9 952 650 0 514 1819 1021 2240 1400 226231
+~ Move `main_dlg_cur` `proe_win` 9 949 649 0 1538 1819 1021 2240 1400 226239
+~ Move `main_dlg_cur` `proe_win` 9 947 648 0 1538 1819 1021 2240 1400 226247
+~ Move `main_dlg_cur` `proe_win` 9 945 647 0 1538 1819 1021 2240 1400 226256
+~ Move `main_dlg_cur` `proe_win` 9 944 647 0 514 1819 1021 2240 1400 226262
+~ Move `main_dlg_cur` `proe_win` 9 943 647 0 514 1819 1021 2240 1400 226271
+~ Move `main_dlg_cur` `proe_win` 9 942 647 0 514 1819 1021 2240 1400 226303
+~ Move `main_dlg_cur` `proe_win` 9 941 647 0 514 1819 1021 2240 1400 226344
+~ Move `main_dlg_cur` `proe_win` 9 940 647 0 514 1819 1021 2240 1400 226368
+~ Move `main_dlg_cur` `proe_win` 9 939 647 0 514 1819 1021 2240 1400 226375
+~ Move `main_dlg_cur` `proe_win` 9 938 647 0 514 1819 1021 2240 1400 226392
+~ Move `main_dlg_cur` `proe_win` 9 937 647 0 514 1819 1021 2240 1400 226399
+~ Move `main_dlg_cur` `proe_win` 9 934 648 0 1538 1819 1021 2240 1400 226407
+~ Move `main_dlg_cur` `proe_win` 9 932 649 0 1538 1819 1021 2240 1400 226414
+~ Move `main_dlg_cur` `proe_win` 9 930 650 0 1538 1819 1021 2240 1400 226423
+~ Move `main_dlg_cur` `proe_win` 9 927 651 0 1538 1819 1021 2240 1400 226432
+~ Move `main_dlg_cur` `proe_win` 9 924 652 0 1538 1819 1021 2240 1400 226441
+~ Move `main_dlg_cur` `proe_win` 9 922 653 0 1538 1819 1021 2240 1400 226448
+~ Move `main_dlg_cur` `proe_win` 9 919 653 0 514 1819 1021 2240 1400 226455
+~ Move `main_dlg_cur` `proe_win` 9 916 655 0 1538 1819 1021 2240 1400 226465
+~ Move `main_dlg_cur` `proe_win` 9 913 656 0 1538 1819 1021 2240 1400 226471
+~ Move `main_dlg_cur` `proe_win` 9 909 658 0 1538 1819 1021 2240 1400 226480
+~ Move `main_dlg_cur` `proe_win` 9 905 659 0 1538 1819 1021 2240 1400 226489
+~ Move `main_dlg_cur` `proe_win` 9 902 660 0 1538 1819 1021 2240 1400 226496
+~ Move `main_dlg_cur` `proe_win` 9 901 661 0 1538 1819 1021 2240 1400 226505
+~ Move `main_dlg_cur` `proe_win` 9 897 662 0 1538 1819 1021 2240 1400 226513
+~ Move `main_dlg_cur` `proe_win` 9 894 663 0 1538 1819 1021 2240 1400 226521
+~ Move `main_dlg_cur` `proe_win` 9 893 663 0 514 1819 1021 2240 1400 226529
+~ Move `main_dlg_cur` `proe_win` 9 891 664 0 1538 1819 1021 2240 1400 226536
+~ Move `main_dlg_cur` `proe_win` 9 890 664 0 514 1819 1021 2240 1400 226544
+~ Move `main_dlg_cur` `proe_win` 9 889 665 0 1538 1819 1021 2240 1400 226553
+~ Move `main_dlg_cur` `proe_win` 9 887 666 0 1538 1819 1021 2240 1400 226564
+~ Move `main_dlg_cur` `proe_win` 9 886 666 0 514 1819 1021 2240 1400 226577
+~ Move `main_dlg_cur` `proe_win` 9 885 666 0 514 1819 1021 2240 1400 226586
+~ Move `main_dlg_cur` `proe_win` 9 885 667 0 1026 1819 1021 2240 1400 226633
+~ Move `main_dlg_cur` `proe_win` 9 884 667 0 514 1819 1021 2240 1400 226649
+~ Move `main_dlg_cur` `proe_win` 9 883 667 0 514 1819 1021 2240 1400 226745
+~ Move `main_dlg_cur` `proe_win` 9 883 668 0 1026 1819 1021 2240 1400 226756
+~ Move `main_dlg_cur` `proe_win` 9 882 668 0 514 1819 1021 2240 1400 226761
+~ Move `main_dlg_cur` `proe_win` 9 880 669 0 1538 1819 1021 2240 1400 226770
+~ Move `main_dlg_cur` `proe_win` 9 880 670 0 1026 1819 1021 2240 1400 226779
+~ Move `main_dlg_cur` `proe_win` 9 879 671 0 1538 1819 1021 2240 1400 226787
+~ Move `main_dlg_cur` `proe_win` 9 878 671 0 514 1819 1021 2240 1400 226795
+~ Move `main_dlg_cur` `proe_win` 9 878 672 0 1026 1819 1021 2240 1400 226803
+~ Move `main_dlg_cur` `proe_win` 9 877 672 0 514 1819 1021 2240 1400 226811
+~ Move `main_dlg_cur` `proe_win` 9 876 673 0 1538 1819 1021 2240 1400 226828
+~ Move `main_dlg_cur` `proe_win` 9 876 674 0 1026 1819 1021 2240 1400 226867
+~ Move `main_dlg_cur` `proe_win` 9 875 674 0 514 1819 1021 2240 1400 226884
+~ Move `main_dlg_cur` `proe_win` 9 875 675 0 1026 1819 1021 2240 1400 226892
+~ Move `main_dlg_cur` `proe_win` 9 874 675 0 514 1819 1021 2240 1400 226899
+~ Move `main_dlg_cur` `proe_win` 9 874 676 0 1026 1819 1021 2240 1400 226908
+~ Move `main_dlg_cur` `proe_win` 9 874 677 0 1026 1819 1021 2240 1400 226915
+~ Move `main_dlg_cur` `proe_win` 9 874 679 0 1026 1819 1021 2240 1400 226930
+~ Move `main_dlg_cur` `proe_win` 9 874 680 0 1026 1819 1021 2240 1400 226939
+~ Move `main_dlg_cur` `proe_win` 9 874 682 0 1026 1819 1021 2240 1400 226947
+~ Move `main_dlg_cur` `proe_win` 9 874 684 0 1026 1819 1021 2240 1400 226956
+~ Move `main_dlg_cur` `proe_win` 9 875 685 0 1538 1819 1021 2240 1400 226964
+~ Move `main_dlg_cur` `proe_win` 9 877 687 0 1538 1819 1021 2240 1400 226970
+~ Move `main_dlg_cur` `proe_win` 9 878 689 0 1538 1819 1021 2240 1400 226979
+~ Move `main_dlg_cur` `proe_win` 9 879 690 0 1538 1819 1021 2240 1400 226987
+~ Move `main_dlg_cur` `proe_win` 9 882 692 0 1538 1819 1021 2240 1400 226995
+~ Move `main_dlg_cur` `proe_win` 9 883 693 0 1538 1819 1021 2240 1400 227002
+~ Move `main_dlg_cur` `proe_win` 9 884 694 0 1538 1819 1021 2240 1400 227011
+~ Move `main_dlg_cur` `proe_win` 9 886 695 0 1538 1819 1021 2240 1400 227019
+~ Move `main_dlg_cur` `proe_win` 9 887 696 0 1538 1819 1021 2240 1400 227026
+~ Move `main_dlg_cur` `proe_win` 9 889 698 0 1538 1819 1021 2240 1400 227034
+~ Move `main_dlg_cur` `proe_win` 9 891 698 0 514 1819 1021 2240 1400 227043
+~ Move `main_dlg_cur` `proe_win` 9 891 699 0 1026 1819 1021 2240 1400 227051
+~ Move `main_dlg_cur` `proe_win` 9 893 699 0 514 1819 1021 2240 1400 227061
+~ Move `main_dlg_cur` `proe_win` 9 895 700 0 1538 1819 1021 2240 1400 227069
+~ Move `main_dlg_cur` `proe_win` 9 896 700 0 514 1819 1021 2240 1400 227076
+~ Move `main_dlg_cur` `proe_win` 9 897 700 0 514 1819 1021 2240 1400 227084
+~ Move `main_dlg_cur` `proe_win` 9 899 701 0 1538 1819 1021 2240 1400 227101
+~ Move `main_dlg_cur` `proe_win` 9 900 701 0 514 1819 1021 2240 1400 227109
+~ Move `main_dlg_cur` `proe_win` 9 901 701 0 514 1819 1021 2240 1400 227117
+~ Move `main_dlg_cur` `proe_win` 9 903 701 0 514 1819 1021 2240 1400 227125
+~ Move `main_dlg_cur` `proe_win` 9 904 701 0 514 1819 1021 2240 1400 227133
+~ Move `main_dlg_cur` `proe_win` 9 906 701 0 514 1819 1021 2240 1400 227141
+~ Move `main_dlg_cur` `proe_win` 9 908 701 0 514 1819 1021 2240 1400 227149
+~ Move `main_dlg_cur` `proe_win` 9 910 701 0 514 1819 1021 2240 1400 227157
+~ Move `main_dlg_cur` `proe_win` 9 912 701 0 514 1819 1021 2240 1400 227165
+~ Move `main_dlg_cur` `proe_win` 9 914 701 0 514 1819 1021 2240 1400 227173
+~ Move `main_dlg_cur` `proe_win` 9 916 701 0 514 1819 1021 2240 1400 227181
+~ Move `main_dlg_cur` `proe_win` 9 918 701 0 514 1819 1021 2240 1400 227188
+~ Move `main_dlg_cur` `proe_win` 9 921 701 0 514 1819 1021 2240 1400 227197
+~ Move `main_dlg_cur` `proe_win` 9 922 701 0 514 1819 1021 2240 1400 227204
+~ Move `main_dlg_cur` `proe_win` 9 923 701 0 514 1819 1021 2240 1400 227213
+~ Move `main_dlg_cur` `proe_win` 9 924 701 0 514 1819 1021 2240 1400 227220
+~ Move `main_dlg_cur` `proe_win` 9 925 701 0 514 1819 1021 2240 1400 227237
+~ Move `main_dlg_cur` `proe_win` 9 926 701 0 514 1819 1021 2240 1400 227245
+~ Move `main_dlg_cur` `proe_win` 9 927 701 0 514 1819 1021 2240 1400 227253
+~ Move `main_dlg_cur` `proe_win` 9 928 701 0 514 1819 1021 2240 1400 227261
+~ Move `main_dlg_cur` `proe_win` 9 930 702 0 1538 1819 1021 2240 1400 227278
+~ Move `main_dlg_cur` `proe_win` 9 932 702 0 514 1819 1021 2240 1400 227286
+~ Move `main_dlg_cur` `proe_win` 9 934 703 0 1538 1819 1021 2240 1400 227293
+~ Move `main_dlg_cur` `proe_win` 9 935 703 0 514 1819 1021 2240 1400 227302
+~ Move `main_dlg_cur` `proe_win` 9 936 704 0 1538 1819 1021 2240 1400 227310
+~ Move `main_dlg_cur` `proe_win` 9 937 704 0 514 1819 1021 2240 1400 227317
+~ Move `main_dlg_cur` `proe_win` 9 938 704 0 514 1819 1021 2240 1400 227325
+~ Move `main_dlg_cur` `proe_win` 9 939 704 0 514 1819 1021 2240 1400 227341
+~ Move `main_dlg_cur` `proe_win` 9 941 705 0 1538 1819 1021 2240 1400 227351
+~ Move `main_dlg_cur` `proe_win` 9 942 705 0 514 1819 1021 2240 1400 227357
+~ Move `main_dlg_cur` `proe_win` 9 944 705 0 514 1819 1021 2240 1400 227368
+~ Move `main_dlg_cur` `proe_win` 9 945 705 0 514 1819 1021 2240 1400 227375
+~ Move `main_dlg_cur` `proe_win` 9 946 706 0 1538 1819 1021 2240 1400 227383
+~ Move `main_dlg_cur` `proe_win` 9 947 706 0 514 1819 1021 2240 1400 227390
+~ Move `main_dlg_cur` `proe_win` 9 948 707 0 1538 1819 1021 2240 1400 227407
+~ Move `main_dlg_cur` `proe_win` 9 949 707 0 514 1819 1021 2240 1400 227414
+~ Move `main_dlg_cur` `proe_win` 9 951 708 0 1538 1819 1021 2240 1400 227575
+~ Move `main_dlg_cur` `proe_win` 9 954 708 0 514 1819 1021 2240 1400 227583
+~ Move `main_dlg_cur` `proe_win` 9 956 709 0 1538 1819 1021 2240 1400 227591
+~ Move `main_dlg_cur` `proe_win` 9 960 710 0 1538 1819 1021 2240 1400 227598
+~ Move `main_dlg_cur` `proe_win` 9 964 711 0 1538 1819 1021 2240 1400 227608
+~ Move `main_dlg_cur` `proe_win` 9 972 714 0 1538 1819 1021 2240 1400 227614
+~ Move `main_dlg_cur` `proe_win` 9 976 714 0 514 1819 1021 2240 1400 227623
+~ Move `main_dlg_cur` `proe_win` 9 979 715 0 1538 1819 1021 2240 1400 227630
+~ Move `main_dlg_cur` `proe_win` 9 982 715 0 514 1819 1021 2240 1400 227641
+~ Move `main_dlg_cur` `proe_win` 9 985 716 0 1538 1819 1021 2240 1400 227647
+~ Move `main_dlg_cur` `proe_win` 9 986 716 0 514 1819 1021 2240 1400 227656
+~ Move `main_dlg_cur` `proe_win` 9 987 716 0 514 1819 1021 2240 1400 227664
+~ Move `main_dlg_cur` `proe_win` 9 988 716 0 514 1819 1021 2240 1400 227681
+~ Move `main_dlg_cur` `proe_win` 9 989 714 0 1538 1819 1021 2240 1400 227971
+~ Move `main_dlg_cur` `proe_win` 9 989 712 0 1026 1819 1021 2240 1400 227979
+~ Move `main_dlg_cur` `proe_win` 9 990 710 0 1538 1819 1021 2240 1400 227987
+~ Move `main_dlg_cur` `proe_win` 9 990 708 0 1026 1819 1021 2240 1400 227995
+~ Move `main_dlg_cur` `proe_win` 9 990 707 0 1026 1819 1021 2240 1400 228003
+~ Move `main_dlg_cur` `proe_win` 9 990 705 0 1026 1819 1021 2240 1400 228010
+~ Move `main_dlg_cur` `proe_win` 9 990 704 0 1026 1819 1021 2240 1400 228027
+~ Move `main_dlg_cur` `proe_win` 9 990 703 0 1026 1819 1021 2240 1400 228187
+~ Move `main_dlg_cur` `proe_win` 9 990 702 0 1026 1819 1021 2240 1400 228204
+~ Move `main_dlg_cur` `proe_win` 9 990 701 0 1026 1819 1021 2240 1400 228213
+~ Move `main_dlg_cur` `proe_win` 9 990 700 0 1026 1819 1021 2240 1400 228219
+~ Move `main_dlg_cur` `proe_win` 9 990 699 0 1026 1819 1021 2240 1400 228228
+~ Move `main_dlg_cur` `proe_win` 9 989 698 0 1538 1819 1021 2240 1400 228235
+~ Move `main_dlg_cur` `proe_win` 9 989 697 0 1026 1819 1021 2240 1400 228245
+~ Move `main_dlg_cur` `proe_win` 9 989 696 0 1026 1819 1021 2240 1400 228252
+~ Move `main_dlg_cur` `proe_win` 9 988 696 0 514 1819 1021 2240 1400 228261
+~ Move `main_dlg_cur` `proe_win` 9 987 695 0 1538 1819 1021 2240 1400 228269
+~ Move `main_dlg_cur` `proe_win` 9 987 694 0 1026 1819 1021 2240 1400 228276
+~ Move `main_dlg_cur` `proe_win` 9 986 693 0 1538 1819 1021 2240 1400 228293
+~ Move `main_dlg_cur` `proe_win` 9 986 692 0 1026 1819 1021 2240 1400 228302
+~ Move `main_dlg_cur` `proe_win` 9 985 692 0 514 1819 1021 2240 1400 228309
+~ Move `main_dlg_cur` `proe_win` 9 985 691 0 1026 1819 1021 2240 1400 228333
+~ Move `main_dlg_cur` `proe_win` 9 984 691 0 514 1819 1021 2240 1400 228469
+~ Move `main_dlg_cur` `proe_win` 9 983 691 0 514 1819 1021 2240 1400 228476
+~ Move `main_dlg_cur` `proe_win` 9 982 691 0 514 1819 1021 2240 1400 228484
+~ Move `main_dlg_cur` `proe_win` 9 980 691 0 514 1819 1021 2240 1400 228492
+~ Move `main_dlg_cur` `proe_win` 9 978 691 0 514 1819 1021 2240 1400 228501
+~ Move `main_dlg_cur` `proe_win` 9 975 691 0 514 1819 1021 2240 1400 228508
+~ Move `main_dlg_cur` `proe_win` 9 972 690 0 1538 1819 1021 2240 1400 228519
+~ Move `main_dlg_cur` `proe_win` 9 968 690 0 514 1819 1021 2240 1400 228524
+~ Move `main_dlg_cur` `proe_win` 9 966 690 0 514 1819 1021 2240 1400 228534
+~ Move `main_dlg_cur` `proe_win` 9 965 690 0 514 1819 1021 2240 1400 228543
+~ Move `main_dlg_cur` `proe_win` 9 963 689 0 1538 1819 1021 2240 1400 228550
+~ Move `main_dlg_cur` `proe_win` 9 962 689 0 514 1819 1021 2240 1400 228559
+~ MButtonDisarm `main_dlg_cur` `proe_win` 9 962 689 0 0 1819 1021 2240 1400 228695
+~ Wheel `main_dlg_cur` `proe_win` 9 731 532 458752 0 1819 1021 2240 1400 229125
+~ Wheel `main_dlg_cur` `proe_win` 9 731 532 458752 0 1819 1021 2240 1400 229228
+~ Wheel `main_dlg_cur` `proe_win` 9 731 532 458752 0 1819 1021 2240 1400 229310
+~ Select `main_dlg_cur` `appl_casc`
+~ Close `main_dlg_cur` `appl_casc`
+~ Command `ProCmdModelOpen` 
+< 2 0.118519 178 0 0 100 2240 0 0 1400 13
+~ Trail `UI Desktop` `UI Desktop` `DLG_PREVIEW_POST` \
+ `file_open`
+~ Select `file_open` `Ph_list.Filelist` 1 `gear.prt`
+~ LButtonArm `main_dlg_cur` `proe_win` 9 1504 616 0 1 1819 1021 2240 1400 238945
+~ Move `main_dlg_cur` `proe_win` 9 1504 616 0 1 1819 1021 2240 1400 238949
+~ LButtonDisarm `main_dlg_cur` `proe_win` 9 1504 616 0 0 1819 1021 2240 1400 239019
+@ sel view 0
+ -2.737217 0.107606 -1.245877 0.053642 -2.985318 -0.375693
+ -1.249365 -0.363929 2.713446 911.173057 628.774013 -1965.630938 1.000000 0.000000 0
+@ stack attr 8
+@ stack attr -1 0  1
+@ stack attr twk_s_eps
+~ Activate `file_open` `Cancel`
+~ Wheel `main_dlg_cur` `proe_win` 9 963 679 393216 0 1819 1021 2240 1400 240822
+~ MButtonArm `main_dlg_cur` `proe_win` 9 1097 683 0 2 1819 1021 2240 1400 241302
+~ Move `main_dlg_cur` `proe_win` 9 1097 682 0 1026 1819 1021 2240 1400 241325
+~ Move `main_dlg_cur` `proe_win` 9 1095 682 0 514 1819 1021 2240 1400 241332
+~ Move `main_dlg_cur` `proe_win` 9 1093 681 0 1538 1819 1021 2240 1400 241341
+~ Move `main_dlg_cur` `proe_win` 9 1089 679 0 1538 1819 1021 2240 1400 241349
+~ Move `main_dlg_cur` `proe_win` 9 1086 678 0 1538 1819 1021 2240 1400 241356
+~ Move `main_dlg_cur` `proe_win` 9 1081 677 0 1538 1819 1021 2240 1400 241365
+~ Move `main_dlg_cur` `proe_win` 9 1074 675 0 1538 1819 1021 2240 1400 241373
+~ Move `main_dlg_cur` `proe_win` 9 1066 673 0 1538 1819 1021 2240 1400 241381
+~ Move `main_dlg_cur` `proe_win` 9 1061 672 0 1538 1819 1021 2240 1400 241389
+~ Move `main_dlg_cur` `proe_win` 9 1055 670 0 1538 1819 1021 2240 1400 241397
+~ Move `main_dlg_cur` `proe_win` 9 1045 667 0 1538 1819 1021 2240 1400 241405
+~ Move `main_dlg_cur` `proe_win` 9 1040 666 0 1538 1819 1021 2240 1400 241414
+~ Move `main_dlg_cur` `proe_win` 9 1036 665 0 1538 1819 1021 2240 1400 241421
+~ Move `main_dlg_cur` `proe_win` 9 1033 664 0 1538 1819 1021 2240 1400 241429
+~ Move `main_dlg_cur` `proe_win` 9 1029 663 0 1538 1819 1021 2240 1400 241437
+~ Move `main_dlg_cur` `proe_win` 9 1027 662 0 1538 1819 1021 2240 1400 241445
+~ Move `main_dlg_cur` `proe_win` 9 1025 662 0 514 1819 1021 2240 1400 241453
+~ Move `main_dlg_cur` `proe_win` 9 1024 661 0 1538 1819 1021 2240 1400 241461
+~ Move `main_dlg_cur` `proe_win` 9 1023 660 0 1538 1819 1021 2240 1400 241469
+~ Move `main_dlg_cur` `proe_win` 9 1022 659 0 1538 1819 1021 2240 1400 241488
+~ Move `main_dlg_cur` `proe_win` 9 1021 659 0 514 1819 1021 2240 1400 241493
+~ Move `main_dlg_cur` `proe_win` 9 1020 659 0 514 1819 1021 2240 1400 241504
+~ Move `main_dlg_cur` `proe_win` 9 1018 658 0 1538 1819 1021 2240 1400 241509
+~ Move `main_dlg_cur` `proe_win` 9 1017 658 0 514 1819 1021 2240 1400 241519
+~ Move `main_dlg_cur` `proe_win` 9 1015 657 0 1538 1819 1021 2240 1400 241527
+~ Move `main_dlg_cur` `proe_win` 9 1014 656 0 1538 1819 1021 2240 1400 241535
+~ Move `main_dlg_cur` `proe_win` 9 1011 655 0 1538 1819 1021 2240 1400 241542
+~ Move `main_dlg_cur` `proe_win` 9 1009 655 0 514 1819 1021 2240 1400 241550
+~ Move `main_dlg_cur` `proe_win` 9 1008 655 0 514 1819 1021 2240 1400 241558
+~ Move `main_dlg_cur` `proe_win` 9 1006 655 0 514 1819 1021 2240 1400 241567
+~ Move `main_dlg_cur` `proe_win` 9 1005 654 0 1538 1819 1021 2240 1400 241574
+~ Move `main_dlg_cur` `proe_win` 9 1003 654 0 514 1819 1021 2240 1400 241582
+~ Move `main_dlg_cur` `proe_win` 9 1002 654 0 514 1819 1021 2240 1400 241590
+~ Move `main_dlg_cur` `proe_win` 9 1001 653 0 1538 1819 1021 2240 1400 241598
+~ Move `main_dlg_cur` `proe_win` 9 999 653 0 514 1819 1021 2240 1400 241607
+~ Move `main_dlg_cur` `proe_win` 9 997 653 0 514 1819 1021 2240 1400 241615
+~ Move `main_dlg_cur` `proe_win` 9 994 653 0 514 1819 1021 2240 1400 241623
+~ Move `main_dlg_cur` `proe_win` 9 992 653 0 514 1819 1021 2240 1400 241631
+~ Move `main_dlg_cur` `proe_win` 9 988 653 0 514 1819 1021 2240 1400 241639
+~ Move `main_dlg_cur` `proe_win` 9 986 653 0 514 1819 1021 2240 1400 241647
+~ Move `main_dlg_cur` `proe_win` 9 983 653 0 514 1819 1021 2240 1400 241655
+~ Move `main_dlg_cur` `proe_win` 9 980 653 0 514 1819 1021 2240 1400 241663
+~ Move `main_dlg_cur` `proe_win` 9 978 654 0 1538 1819 1021 2240 1400 241671
+~ Move `main_dlg_cur` `proe_win` 9 975 654 0 514 1819 1021 2240 1400 241679
+~ Move `main_dlg_cur` `proe_win` 9 973 655 0 1538 1819 1021 2240 1400 241687
+~ Move `main_dlg_cur` `proe_win` 9 971 656 0 1538 1819 1021 2240 1400 241695
+~ Move `main_dlg_cur` `proe_win` 9 969 656 0 514 1819 1021 2240 1400 241703
+~ Move `main_dlg_cur` `proe_win` 9 968 657 0 1538 1819 1021 2240 1400 241711
+~ Move `main_dlg_cur` `proe_win` 9 966 658 0 1538 1819 1021 2240 1400 241718
+~ Move `main_dlg_cur` `proe_win` 9 965 659 0 1538 1819 1021 2240 1400 241726
+~ Move `main_dlg_cur` `proe_win` 9 964 659 0 514 1819 1021 2240 1400 241735
+~ Move `main_dlg_cur` `proe_win` 9 963 660 0 1538 1819 1021 2240 1400 241742
+~ Move `main_dlg_cur` `proe_win` 9 961 661 0 1538 1819 1021 2240 1400 241751
+~ Move `main_dlg_cur` `proe_win` 9 961 662 0 1026 1819 1021 2240 1400 241758
+~ Move `main_dlg_cur` `proe_win` 9 960 663 0 1538 1819 1021 2240 1400 241769
+~ Move `main_dlg_cur` `proe_win` 9 959 664 0 1538 1819 1021 2240 1400 241774
+~ Move `main_dlg_cur` `proe_win` 9 958 665 0 1538 1819 1021 2240 1400 241785
+~ Move `main_dlg_cur` `proe_win` 9 957 667 0 1538 1819 1021 2240 1400 241791
+~ Move `main_dlg_cur` `proe_win` 9 957 669 0 1026 1819 1021 2240 1400 241800
+~ Move `main_dlg_cur` `proe_win` 9 956 669 0 514 1819 1021 2240 1400 241806
+~ Move `main_dlg_cur` `proe_win` 9 956 671 0 1026 1819 1021 2240 1400 241816
+~ Move `main_dlg_cur` `proe_win` 9 956 672 0 1026 1819 1021 2240 1400 241832
+~ Move `main_dlg_cur` `proe_win` 9 955 673 0 1538 1819 1021 2240 1400 241841
+~ Move `main_dlg_cur` `proe_win` 9 955 674 0 1026 1819 1021 2240 1400 241856
+~ Move `main_dlg_cur` `proe_win` 9 954 675 0 1538 1819 1021 2240 1400 241865
+~ Move `main_dlg_cur` `proe_win` 9 954 676 0 1026 1819 1021 2240 1400 241881
+~ Move `main_dlg_cur` `proe_win` 9 954 678 0 1026 1819 1021 2240 1400 241888
+~ Move `main_dlg_cur` `proe_win` 9 954 679 0 1026 1819 1021 2240 1400 241896
+~ Move `main_dlg_cur` `proe_win` 9 954 681 0 1026 1819 1021 2240 1400 241905
+~ Move `main_dlg_cur` `proe_win` 9 953 683 0 1538 1819 1021 2240 1400 241920
+~ Move `main_dlg_cur` `proe_win` 9 953 684 0 1026 1819 1021 2240 1400 241929
+~ Move `main_dlg_cur` `proe_win` 9 953 685 0 1026 1819 1021 2240 1400 241936
+~ Move `main_dlg_cur` `proe_win` 9 953 686 0 1026 1819 1021 2240 1400 241945
+~ Move `main_dlg_cur` `proe_win` 9 953 687 0 1026 1819 1021 2240 1400 241952
+~ Move `main_dlg_cur` `proe_win` 9 953 689 0 1026 1819 1021 2240 1400 241960
+~ Move `main_dlg_cur` `proe_win` 9 953 690 0 1026 1819 1021 2240 1400 241969
+~ Move `main_dlg_cur` `proe_win` 9 953 692 0 1026 1819 1021 2240 1400 241977
+~ Move `main_dlg_cur` `proe_win` 9 953 693 0 1026 1819 1021 2240 1400 241985
+~ Move `main_dlg_cur` `proe_win` 9 953 695 0 1026 1819 1021 2240 1400 241992
+~ Move `main_dlg_cur` `proe_win` 9 953 697 0 1026 1819 1021 2240 1400 242000
+~ Move `main_dlg_cur` `proe_win` 9 953 699 0 1026 1819 1021 2240 1400 242009
+~ Move `main_dlg_cur` `proe_win` 9 953 701 0 1026 1819 1021 2240 1400 242017
+~ Move `main_dlg_cur` `proe_win` 9 954 703 0 1538 1819 1021 2240 1400 242025
+~ Move `main_dlg_cur` `proe_win` 9 955 705 0 1538 1819 1021 2240 1400 242032
+~ Move `main_dlg_cur` `proe_win` 9 955 706 0 1026 1819 1021 2240 1400 242041
+~ Move `main_dlg_cur` `proe_win` 9 956 708 0 1538 1819 1021 2240 1400 242049
+~ Move `main_dlg_cur` `proe_win` 9 956 710 0 1026 1819 1021 2240 1400 242057
+~ Move `main_dlg_cur` `proe_win` 9 958 711 0 1538 1819 1021 2240 1400 242067
+~ Move `main_dlg_cur` `proe_win` 9 958 713 0 1026 1819 1021 2240 1400 242072
+~ Move `main_dlg_cur` `proe_win` 9 959 714 0 1538 1819 1021 2240 1400 242083
+~ Move `main_dlg_cur` `proe_win` 9 960 714 0 514 1819 1021 2240 1400 242088
+~ Move `main_dlg_cur` `proe_win` 9 961 714 0 514 1819 1021 2240 1400 242107
+~ Move `main_dlg_cur` `proe_win` 9 962 714 0 514 1819 1021 2240 1400 242116
+~ Move `main_dlg_cur` `proe_win` 9 963 714 0 514 1819 1021 2240 1400 242123
+~ Move `main_dlg_cur` `proe_win` 9 965 714 0 514 1819 1021 2240 1400 242130
+~ Move `main_dlg_cur` `proe_win` 9 968 714 0 514 1819 1021 2240 1400 242139
+~ Move `main_dlg_cur` `proe_win` 9 971 712 0 1538 1819 1021 2240 1400 242146
+~ Move `main_dlg_cur` `proe_win` 9 975 710 0 1538 1819 1021 2240 1400 242156
+~ Move `main_dlg_cur` `proe_win` 9 978 708 0 1538 1819 1021 2240 1400 242162
+~ Move `main_dlg_cur` `proe_win` 9 983 706 0 1538 1819 1021 2240 1400 242171
+~ Move `main_dlg_cur` `proe_win` 9 993 701 0 1538 1819 1021 2240 1400 242178
+~ Move `main_dlg_cur` `proe_win` 9 1000 697 0 1538 1819 1021 2240 1400 242187
+~ Move `main_dlg_cur` `proe_win` 9 1004 695 0 1538 1819 1021 2240 1400 242195
+~ Move `main_dlg_cur` `proe_win` 9 1018 690 0 1538 1819 1021 2240 1400 242203
+~ Move `main_dlg_cur` `proe_win` 9 1026 685 0 1538 1819 1021 2240 1400 242211
+~ Move `main_dlg_cur` `proe_win` 9 1033 681 0 1538 1819 1021 2240 1400 242218
+~ Move `main_dlg_cur` `proe_win` 9 1044 676 0 1538 1819 1021 2240 1400 242227
+~ Move `main_dlg_cur` `proe_win` 9 1057 670 0 1538 1819 1021 2240 1400 242234
+~ Move `main_dlg_cur` `proe_win` 9 1070 663 0 1538 1819 1021 2240 1400 242243
+~ Move `main_dlg_cur` `proe_win` 9 1080 658 0 1538 1819 1021 2240 1400 242250
+~ Move `main_dlg_cur` `proe_win` 9 1087 654 0 1538 1819 1021 2240 1400 242258
+~ Move `main_dlg_cur` `proe_win` 9 1099 649 0 1538 1819 1021 2240 1400 242266
+~ Move `main_dlg_cur` `proe_win` 9 1106 647 0 1538 1819 1021 2240 1400 242274
+~ Move `main_dlg_cur` `proe_win` 9 1113 643 0 1538 1819 1021 2240 1400 242283
+~ Move `main_dlg_cur` `proe_win` 9 1117 642 0 1538 1819 1021 2240 1400 242290
+~ Move `main_dlg_cur` `proe_win` 9 1120 641 0 1538 1819 1021 2240 1400 242299
+~ Move `main_dlg_cur` `proe_win` 9 1123 641 0 514 1819 1021 2240 1400 242307
+~ Move `main_dlg_cur` `proe_win` 9 1125 640 0 1538 1819 1021 2240 1400 242314
+~ Move `main_dlg_cur` `proe_win` 9 1127 640 0 514 1819 1021 2240 1400 242323
+~ Move `main_dlg_cur` `proe_win` 9 1128 640 0 514 1819 1021 2240 1400 242331
+~ Move `main_dlg_cur` `proe_win` 9 1129 640 0 514 1819 1021 2240 1400 242339
+~ Move `main_dlg_cur` `proe_win` 9 1130 640 0 514 1819 1021 2240 1400 242372
+~ Move `main_dlg_cur` `proe_win` 9 1132 640 0 514 1819 1021 2240 1400 242388
+~ Move `main_dlg_cur` `proe_win` 9 1133 642 0 1538 1819 1021 2240 1400 242397
+~ Move `main_dlg_cur` `proe_win` 9 1135 644 0 1538 1819 1021 2240 1400 242405
+~ Move `main_dlg_cur` `proe_win` 9 1137 646 0 1538 1819 1021 2240 1400 242413
+~ Move `main_dlg_cur` `proe_win` 9 1140 648 0 1538 1819 1021 2240 1400 242421
+~ Move `main_dlg_cur` `proe_win` 9 1141 652 0 1538 1819 1021 2240 1400 242430
+~ Move `main_dlg_cur` `proe_win` 9 1144 655 0 1538 1819 1021 2240 1400 242438
+~ Move `main_dlg_cur` `proe_win` 9 1146 657 0 1538 1819 1021 2240 1400 242446
+~ Move `main_dlg_cur` `proe_win` 9 1149 661 0 1538 1819 1021 2240 1400 242453
+~ Move `main_dlg_cur` `proe_win` 9 1152 664 0 1538 1819 1021 2240 1400 242461
+~ Move `main_dlg_cur` `proe_win` 9 1154 668 0 1538 1819 1021 2240 1400 242468
+~ Move `main_dlg_cur` `proe_win` 9 1157 672 0 1538 1819 1021 2240 1400 242477
+~ Move `main_dlg_cur` `proe_win` 9 1159 676 0 1538 1819 1021 2240 1400 242485
+~ Move `main_dlg_cur` `proe_win` 9 1161 682 0 1538 1819 1021 2240 1400 242492
+~ Move `main_dlg_cur` `proe_win` 9 1163 684 0 1538 1819 1021 2240 1400 242501
+~ Move `main_dlg_cur` `proe_win` 9 1164 688 0 1538 1819 1021 2240 1400 242509
+~ Move `main_dlg_cur` `proe_win` 9 1165 692 0 1538 1819 1021 2240 1400 242517
+~ Move `main_dlg_cur` `proe_win` 9 1165 693 0 1026 1819 1021 2240 1400 242525
+~ Move `main_dlg_cur` `proe_win` 9 1166 697 0 1538 1819 1021 2240 1400 242533
+~ Move `main_dlg_cur` `proe_win` 9 1166 700 0 1026 1819 1021 2240 1400 242541
+~ Move `main_dlg_cur` `proe_win` 9 1167 701 0 1538 1819 1021 2240 1400 242548
+~ Move `main_dlg_cur` `proe_win` 9 1167 704 0 1026 1819 1021 2240 1400 242557
+~ Move `main_dlg_cur` `proe_win` 9 1167 705 0 1026 1819 1021 2240 1400 242565
+~ Move `main_dlg_cur` `proe_win` 9 1168 707 0 1538 1819 1021 2240 1400 242574
+~ Move `main_dlg_cur` `proe_win` 9 1168 709 0 1026 1819 1021 2240 1400 242581
+~ Move `main_dlg_cur` `proe_win` 9 1168 710 0 1026 1819 1021 2240 1400 242589
+~ Move `main_dlg_cur` `proe_win` 9 1168 712 0 1026 1819 1021 2240 1400 242597
+~ Move `main_dlg_cur` `proe_win` 9 1168 714 0 1026 1819 1021 2240 1400 242605
+~ Move `main_dlg_cur` `proe_win` 9 1168 716 0 1026 1819 1021 2240 1400 242616
+~ Move `main_dlg_cur` `proe_win` 9 1168 717 0 1026 1819 1021 2240 1400 242621
+~ Move `main_dlg_cur` `proe_win` 9 1168 721 0 1026 1819 1021 2240 1400 242630
+~ Move `main_dlg_cur` `proe_win` 9 1167 723 0 1538 1819 1021 2240 1400 242636
+~ Move `main_dlg_cur` `proe_win` 9 1166 725 0 1538 1819 1021 2240 1400 242647
+~ Move `main_dlg_cur` `proe_win` 9 1165 728 0 1538 1819 1021 2240 1400 242652
+~ Move `main_dlg_cur` `proe_win` 9 1164 730 0 1538 1819 1021 2240 1400 242664
+~ Move `main_dlg_cur` `proe_win` 9 1163 731 0 1538 1819 1021 2240 1400 242669
+~ Move `main_dlg_cur` `proe_win` 9 1161 733 0 1538 1819 1021 2240 1400 242679
+~ Move `main_dlg_cur` `proe_win` 9 1161 734 0 1026 1819 1021 2240 1400 242685
+~ Move `main_dlg_cur` `proe_win` 9 1160 734 0 514 1819 1021 2240 1400 242695
+~ Move `main_dlg_cur` `proe_win` 9 1158 735 0 1538 1819 1021 2240 1400 242704
+~ Move `main_dlg_cur` `proe_win` 9 1157 735 0 514 1819 1021 2240 1400 242719
+~ Move `main_dlg_cur` `proe_win` 9 1156 736 0 1538 1819 1021 2240 1400 242727
+~ Move `main_dlg_cur` `proe_win` 9 1155 736 0 514 1819 1021 2240 1400 242734
+~ Move `main_dlg_cur` `proe_win` 9 1153 736 0 514 1819 1021 2240 1400 242743
+~ Move `main_dlg_cur` `proe_win` 9 1151 736 0 514 1819 1021 2240 1400 242750
+~ Move `main_dlg_cur` `proe_win` 9 1147 736 0 514 1819 1021 2240 1400 242758
+~ Move `main_dlg_cur` `proe_win` 9 1145 736 0 514 1819 1021 2240 1400 242767
+~ Move `main_dlg_cur` `proe_win` 9 1138 734 0 1538 1819 1021 2240 1400 242775
+~ Move `main_dlg_cur` `proe_win` 9 1132 733 0 1538 1819 1021 2240 1400 242782
+~ Move `main_dlg_cur` `proe_win` 9 1126 732 0 1538 1819 1021 2240 1400 242791
+~ Move `main_dlg_cur` `proe_win` 9 1120 730 0 1538 1819 1021 2240 1400 242799
+~ Move `main_dlg_cur` `proe_win` 9 1110 729 0 1538 1819 1021 2240 1400 242807
+~ Move `main_dlg_cur` `proe_win` 9 1103 728 0 1538 1819 1021 2240 1400 242815
+~ Move `main_dlg_cur` `proe_win` 9 1098 728 0 514 1819 1021 2240 1400 242823
+~ Move `main_dlg_cur` `proe_win` 9 1088 726 0 1538 1819 1021 2240 1400 242830
+~ Move `main_dlg_cur` `proe_win` 9 1083 725 0 1538 1819 1021 2240 1400 242838
+~ Move `main_dlg_cur` `proe_win` 9 1078 724 0 1538 1819 1021 2240 1400 242847
+~ Move `main_dlg_cur` `proe_win` 9 1074 724 0 514 1819 1021 2240 1400 242854
+~ Move `main_dlg_cur` `proe_win` 9 1069 723 0 1538 1819 1021 2240 1400 242862
+~ Move `main_dlg_cur` `proe_win` 9 1063 721 0 1538 1819 1021 2240 1400 242870
+~ Move `main_dlg_cur` `proe_win` 9 1059 720 0 1538 1819 1021 2240 1400 242878
+~ Move `main_dlg_cur` `proe_win` 9 1055 720 0 514 1819 1021 2240 1400 242887
+~ Move `main_dlg_cur` `proe_win` 9 1052 720 0 514 1819 1021 2240 1400 242895
+~ Move `main_dlg_cur` `proe_win` 9 1049 719 0 1538 1819 1021 2240 1400 242903
+~ Move `main_dlg_cur` `proe_win` 9 1046 719 0 514 1819 1021 2240 1400 242910
+~ Move `main_dlg_cur` `proe_win` 9 1044 719 0 514 1819 1021 2240 1400 242918
+~ Move `main_dlg_cur` `proe_win` 9 1042 719 0 514 1819 1021 2240 1400 242927
+~ Move `main_dlg_cur` `proe_win` 9 1041 718 0 1538 1819 1021 2240 1400 242935
+~ Move `main_dlg_cur` `proe_win` 9 1040 718 0 514 1819 1021 2240 1400 242945
+~ Move `main_dlg_cur` `proe_win` 9 1039 718 0 514 1819 1021 2240 1400 242950
+~ MButtonDisarm `main_dlg_cur` `proe_win` 9 1039 718 0 0 1819 1021 2240 1400 243001
+~ RButtonArm `main_dlg_cur` `proe_win` 9 1107 663 0 4 1819 1021 2240 1400 249558
+~ Move `main_dlg_cur` `proe_win` 9 1075 706 0 1540 1819 1021 2240 1400 249564
+~ Move `main_dlg_cur` `proe_win` 9 1044 749 0 1540 1819 1021 2240 1400 249573
+~ Move `main_dlg_cur` `proe_win` 9 1018 785 0 1540 1819 1021 2240 1400 249583
+~ Move `main_dlg_cur` `proe_win` 9 966 848 0 1540 1819 1021 2240 1400 249588
+~ Move `main_dlg_cur` `proe_win` 9 911 905 0 1540 1819 1021 2240 1400 249599
+~ Move `main_dlg_cur` `proe_win` 9 861 950 0 1540 1819 1021 2240 1400 249608
+~ RButtonDisarm `main_dlg_cur` `proe_win` 9 861 950 0 0 1819 1021 2240 1400 249608
+@ sel_rmb_cmds 1
+~ Select `main_dlg_cur` `appl_casc`
+~ Close `main_dlg_cur` `appl_casc`
+~ Command `ProCmdModelOpen` 
+< 2 0.118519 178 0 0 100 2240 0 0 1400 13
+~ Trail `UI Desktop` `UI Desktop` `DLG_PREVIEW_POST` \
+ `file_open`
+~ Activate `file_open` `SAB_F:\\UPT\\Mecanica\\Robotica-dual\\Anul_II_mec\\Sem_2\\Hamilton_CE\\SA_II\
+\\rollerMixer`
+~ Select `file_open` `Ph_list.Filelist` 1 `Proiect Dragos`
+~ Select `file_open` `Ph_list.Filelist` 1 `rola`
+~ Activate `file_open` `Ph_list.Filelist` 1 `rola`
+~ Select `file_open` `Ph_list.Filelist` 1 `cap-rola.prt`
+~ Select `file_open` `Ph_list.Filelist` 1 `cap-rola.prt`
+~ Activate `file_open` `Ph_list.Filelist` 1 `cap-rola.prt`
+!Command ProCmdModelOpenExe was pushed from the software.
+< 2 1.079000 1079 0 0 1079 2240 0 0 1400 13
+< 2 1.033000 1033 0 0 998 2240 0 0 1400 13
+< 2 1.211259 1807 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1737 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1761 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1785 0 0 1022 2240 0 0 1400 13
+< 2 1.211259 1809 0 0 1022 2240 0 0 1400 13
+!28-May-26 18:09:05  Start F:\UPT\Mecanica\Robotica-dual\Anul_II_mec\Sem_2\Hamilton_CE\SA_II\rollerMixer\rola\cap-rola.prt.6
+!28-May-26 18:09:05  End   F:\UPT\Mecanica\Robotica-dual\Anul_II_mec\Sem_2\Hamilton_CE\SA_II\rollerMixer\rola\cap-rola.prt.6
+< 2 1.211259 1691 0 0 1022 2240 0 0 1400 13
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+< 2 1.204148 1691 0 0 1016 2240 0 0 1400 13
+< 2 1.218370 1822 0 0 1028 2240 0 0 1400 13
+~ Resize `main_dlg_cur` `main_dlg_cur` 0
+~ Select `main_dlg_cur` `appl_casc`
+~ Close `main_dlg_cur` `appl_casc`
+~ Command `ProCmdModelSaveAs` 
+~ Activate `file_saveas` `SAB_F:\\UPT\\Mecanica\\Robotica-dual\\Anul_II_mec\\Sem_2\\Hamilton_CE\\SA_II\
+\\rollerMixer`
+~ Select `file_saveas` `ph_list.Filelist` 1 `3D-print`
+~ Activate `file_saveas` `ph_list.Filelist` 1 `3D-print`
+~ Open `file_saveas` `type_option`
+~ Close `file_saveas` `type_option`
+~ Select `file_saveas` `type_option` 1 `db_74301`
+~ Activate `file_saveas` `chk_customize_export` 1
+~ Activate `file_saveas` `OK`
+~ Update `export_slice` `ChordHeightPanel` `0`
+~ Activate `export_slice` `ChordHeightPanel`
+!%CEThe maximum chord height value must be between 0.0100 and 47.8084.
+~ FocusOut `export_slice` `ChordHeightPanel`
+~ Update `export_slice` `AngleControlPanel` `1`
+~ Activate `export_slice` `AngleControlPanel`
+~ FocusOut `export_slice` `AngleControlPanel`
+~ Activate `export_slice` `Apply`
+!%CI5650 facets have been created.
+~ Activate `export_slice` `OK`
+!%CI5650 facets have been created.
+!%CI3MF file cap-rola.3mf has been created.
+~ Minimize `main_dlg_cur` `main_dlg_cur`
+~ Trail `UI Desktop` `UI Desktop` `ActivateOnFocus` \
+ `main_dlg_w1`
+!MT_CUST - Applied settings for mode # 6 : MT Asm Design
+~ Minimize `main_dlg_cur` `main_dlg_cur`
+~ Close `SA_BROWSER_WELCOME_SCREEN` `SA_BROWSER_WELCOME_SCREEN`
+~ Restore `main_dlg_cur` `main_dlg_cur`
+~ Move `main_dlg_cur` `proe_win` 9 675 169 33554432 0 1819 1021 2240 1400 563071
+>M Chain_oa_sel_CB ProeWin0 675 169 c0 20000 1819 0 0 1021 2240 0 0 1400 13
+~ Key `main_dlg_cur` `proe_win` 9 661 217 38993939 1536 1819 1021 2240 1400 563615 `Ctrl+S`
+~ Command `ProCmdModelSave` 
+!%CIANSAMBLU_MARE has been saved.
+~ Move `main_dlg_cur` `proe_win` 9 979 137 0 0 1819 1021 2240 1400 563946
+>M Chain_oa_sel_CB ProeWin0 979 137 c0 0 1819 0 0 1021 2240 0 0 1400 13
+~ Close `main_dlg_cur` `main_dlg_cur`
+!Command ProCmdWinOSCloseAsyn was pushed from the software.
+!Command ProCmdWinClose was pushed from the software.
+!%CIBase window cannot be closed.
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+~ Move `main_dlg_cur` `proe_win` 9 1270 225 67108864 0 1822 1028 2240 1400 565701
+~ Exit `main_dlg_cur` `proe_win` 9 1270 225 67108864 0 1822 1028 2240 1400 565851
+~ Trail `UI Desktop` `UI Desktop` `ActivateOnFocus` \
+ `main_dlg_w1`
+~ Move `main_dlg_cur` `proe_win` 9 870 238 67108864 0 1819 1021 2240 1400 566517
+~ Exit `main_dlg_cur` `proe_win` 9 860 237 67108864 0 1819 1021 2240 1400 566668
+~ Enter `main_dlg_cur` `proe_win` 9 45 449 67108864 1536 1819 1021 2240 1400 569102
+~ Move `main_dlg_cur` `proe_win` 9 83 427 0 0 1819 1021 2240 1400 569243
+~ Close `main_dlg_cur` `main_dlg_cur`
+!Command ProCmdWinOSCloseAsyn was pushed from the software.
+~ Close `main_dlg_cur` `main_dlg_cur`
+!Command ProCmdWinOSCloseAsyn was pushed from the software.
+~ Enter `main_dlg_cur` `proe_win` 9 1528 38 67108864 1536 1819 1021 2240 1400 572094
+~ Exit `main_dlg_cur` `proe_win` 9 1231 222 67108864 1536 1819 1021 2240 1400 572218
+~ Trail `UI Desktop` `UI Desktop` `ActivateOnFocus` \
+ `main_dlg_w2`
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+!MT_CUST - Applied settings for mode # 1 : MT Part Solid
+~ Move `main_dlg_cur` `proe_win` 9 1215 242 33554432 0 1822 1028 2240 1400 573033
+>M Chain_oa_sel_CB ProeWin2 1215 242 c0 20000 1822 0 0 1028 2240 0 0 1400 13
+~ Command `ProCmdModelSave` 
+!%CICAP-ROLA has been saved.
+~ Move `main_dlg_cur` `proe_win` 9 1379 134 0 0 1822 1028 2240 1400 573672
+>M Chain_oa_sel_CB ProeWin2 1379 134 c0 0 1822 0 0 1028 2240 0 0 1400 13
+~ Close `main_dlg_cur` `main_dlg_cur`
+!Command ProCmdWinOSCloseAsyn was pushed from the software.
+!Command ProCmdWinClose was pushed from the software.
+~ Move `main_dlg_cur` `proe_win` 9 1134 411 67108864 0 1819 1021 2240 1400 575162
+~ Exit `main_dlg_cur` `proe_win` 9 1085 409 67108864 0 1819 1021 2240 1400 575317
+~ Close `main_dlg_cur` `main_dlg_cur`
+!Command ProCmdOSExit was pushed from the software.
+! Message Dialog: Warning
+!               : Creo Parametric Student Edition (for educational use only) will terminate and any unsaved work will be lost.
+!               : Do you really want to exit?
+~ Activate `UI Message Dialog` `yes`
+!End of Trail File
